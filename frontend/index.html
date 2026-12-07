@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>甜品风味星球 · 环球甜品风味与宿舍复刻可视分析系统</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M8 17h16l-2.2 10H10.2L8 17z' fill='%23F2D7B6' stroke='%233A251B' stroke-width='1.8'/%3E%3Cpath d='M6.5 16.5c0-3.3 2.8-5.5 5.5-5.5 1-2.5 3.1-4 5-4 2.4 0 4.2 1.7 4.7 4.1 2.4.4 4.3 2.5 4.3 5.4H6.5z' fill='%23F7CFD4' stroke='%233A251B' stroke-width='1.8'/%3E%3Ccircle cx='16.5' cy='6' r='2.5' fill='%23B84A39'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script src="/lib/d3.min.js"></script>
+  <script src="/lib/topojson-client.min.js"></script>
+</head>
+<body class="is-welcome">
+  <div id="app-shell">
+    <!-- Persistent Top Bar (hidden on welcome screen) -->
+    <header id="topbar" class="topbar hidden" role="banner">
+      <div class="topbar-left">
+        <button id="btn-brand-welcome" class="brand-btn" title="返回圣诞欢迎页">
+          <span class="brand-icon" id="brand-svg-slot"></span>
+          <span class="brand-text">
+            <strong>甜品风味星球</strong>
+            <small>Dessert Flavor Atlas</small>
+          </span>
+        </button>
+      </div>
+
+      <nav class="topbar-nav" aria-label="主视图切换">
+        <button class="nav-tab active" data-view="explore">地图 × 风味网络</button>
+        <button class="nav-tab" data-view="dashboard">数据分析仪表盘</button>
+        <button class="nav-tab" data-view="planets">甜品星球 × 对比</button>
+        <button class="nav-tab" data-view="recipes">宿舍食谱筛选</button>
+      </nav>
+
+      <div class="topbar-right">
+        <button id="btn-compare-badge" class="pill-btn compare-pill hidden" title="跳转到双甜品对比"></button>
+        <button id="btn-mute" class="icon-btn" title="切换圣诞音效开关" aria-label="音效开关">
+          <span id="mute-label">音效：开</span>
+        </button>
+        <button id="btn-open-validation" class="pill-btn validation-btn">验证与反思</button>
+      </div>
+    </header>
+
+    <!-- Active Filter Pill Bar -->
+    <div id="filter-bar" class="filter-bar hidden" aria-live="polite"></div>
+
+    <!-- Main View Containers -->
+    <main id="main-stage" class="main-stage">
+      <section id="view-welcome" class="view-section active"></section>
+      <section id="view-explore" class="view-section hidden"></section>
+      <section id="view-dashboard" class="view-section hidden"></section>
+      <section id="view-planets" class="view-section hidden"></section>
+      <section id="view-recipes" class="view-section hidden"></section>
+    </main>
+  </div>
+
+  <!-- Global Tooltip -->
+  <div id="global-tooltip" class="global-tooltip hidden" role="tooltip"></div>
+
+  <!-- Dessert Detail Modal -->
+  <div id="detail-modal-backdrop" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div id="detail-modal" class="detail-modal"></div>
+  </div>
+
+  <!-- Validation & AI Reflection Slide-over Drawer -->
+  <div id="validation-drawer-backdrop" class="drawer-backdrop hidden">
+    <aside id="validation-drawer" class="validation-drawer" aria-label="定量验证与AI协作反思"></aside>
+  </div>
+
+  <script src="/js/audio.js"></script>
+  <script src="/js/illustrations.js"></script>
+  <script src="/js/state.js"></script>
+  <script src="/js/view_welcome.js"></script>
+  <script src="/js/view_explore.js"></script>
+  <script src="/js/view_dashboard.js"></script>
+  <script src="/js/view_planets.js"></script>
+  <script src="/js/view_recipes.js"></script>
+  <script src="/js/view_validation.js"></script>
+  <script src="/js/app.js"></script>
+</body>
+</html>

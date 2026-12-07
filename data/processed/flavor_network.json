@@ -1,0 +1,3355 @@
+{
+  "total_recipes": 167,
+  "nodes": [
+    {
+      "id": "citrus",
+      "name_zh": "柑橘果酸",
+      "family": "fruit",
+      "family_zh": "果香系",
+      "color": "#D96B78",
+      "count": 42,
+      "share": 0.2515,
+      "top_partners_lift": [
+        {
+          "id": "cheese",
+          "name_zh": "丝滑芝士",
+          "raw_count": 8,
+          "lift": 1.988
+        },
+        {
+          "id": "coffee_liqueur",
+          "name_zh": "咖啡微醺",
+          "raw_count": 7,
+          "lift": 1.637
+        },
+        {
+          "id": "berry",
+          "name_zh": "浆果酸甜",
+          "raw_count": 12,
+          "lift": 1.491
+        }
+      ],
+      "top_partners_raw": [
+        {
+          "id": "dairy_cream",
+          "name_zh": "醇厚奶香",
+          "raw_count": 33,
+          "lift": 0.911
+        },
+        {
+          "id": "warm_spice",
+          "name_zh": "肉桂暖香",
+          "raw_count": 18,
+          "lift": 1.068
+        },
+        {
+          "id": "nut_seed",
+          "name_zh": "烘焙坚果",
+          "raw_count": 15,
+          "lift": 1.325
+        }
+      ]
+    },
+    {
+      "id": "berry",
+      "name_zh": "浆果酸甜",
+      "family": "fruit",
+      "family_zh": "果香系",
+      "color": "#D96B78",
+      "count": 32,
+      "share": 0.1916,
+      "top_partners_lift": [
+        {
+          "id": "citrus",
+          "name_zh": "柑橘果酸",
+          "raw_count": 12,
+          "lift": 1.491
+        },
+        {
+          "id": "nut_seed",
+          "name_zh": "烘焙坚果",
+          "raw_count": 11,
+          "lift": 1.276
+        },
+        {
+          "id": "orchard_dried",
+          "name_zh": "果园干果",
+          "raw_count": 12,
+          "lift": 1.228
+        }
+      ],
+      "top_partners_raw": [
+        {
+          "id": "dairy_cream",
+          "name_zh": "醇厚奶香",
+          "raw_count": 29,
+          "lift": 1.051
+        },
+        {
+          "id": "warm_spice",
+          "name_zh": "肉桂暖香",
+          "raw_count": 14,
+          "lift": 1.09
+        },
+        {
+          "id": "citrus",
+          "name_zh": "柑橘果酸",
+          "raw_count": 12,
+          "lift": 1.491
+        }
+      ]
+    },
+    {
+      "id": "orchard_dried",
+      "name_zh": "果园干果",
+      "family": "fruit",
+      "family_zh": "果香系",
+      "color": "#D96B78",
+      "count": 51,
+      "share": 0.3054,
+      "top_partners_lift": [
+        {
+          "id": "coffee_liqueur",
+          "name_zh": "咖啡微醺",
+          "raw_count": 9,
+          "lift": 1.734
+        },
+        {
+          "id": "caramel_honey",
+          "name_zh": "焦糖蜜香",
+          "raw_count": 28,
+          "lift": 1.581
+        },
+        {
+          "id": "berry",
+          "name_zh": "浆果酸甜",
+          "raw_count": 12,
+          "lift": 1.228
+        }
+      ],
+      "top_partners_raw": [
+        {
+          "id": "dairy_cream",
+          "name_zh": "醇厚奶香",
+          "raw_count": 46,
+          "lift": 1.046
+        },
+        {
+          "id": "caramel_honey",
+          "name_zh": "焦糖蜜香",
+          "raw_count": 28,
+          "lift": 1.581
+        },
+        {
+          "id": "warm_spice",
+          "name_zh": "肉桂暖香",
+          "raw_count": 25,
+          "lift": 1.222
+        }
+      ]
+    },
+    {
+      "id": "tropical_coconut",
+      "name_zh": "热带椰香",
+      "family": "fruit",
+      "family_zh": "果香系",
+      "color": "#D96B78",
+      "count": 28,
+      "share": 0.1677,
+      "top_partners_lift": [
+        {
+          "id": "vanilla",
+          "name_zh": "香草清甜",
+          "raw_count": 14,
+          "lift": 1.285
+        },
+        {
+          "id": "chocolate_cocoa",
+          "name_zh": "醇苦可可",
+          "raw_count": 5,
+          "lift": 1.147
+        },
+        {
+          "id": "warm_spice",
+          "name_zh": "肉桂暖香",
+          "raw_count": 12,
+          "lift": 1.068
+        }
+      ],
+      "top_partners_raw": [
+        {
+          "id": "dairy_cream",
+          "name_zh": "醇厚奶香",
+          "raw_count": 21,
+          "lift": 0.87
+        },
+        {
+          "id": "vanilla",
+          "name_zh": "香草清甜",
+          "raw_count": 14,
+          "lift": 1.285
+        },
+        {
+          "id": "warm_spice",
+          "name_zh": "肉桂暖香",
+          "raw_count": 12,
+          "lift": 1.068
+        }
+      ]
+    },
+    {
+      "id": "dairy_cream",
+      "name_zh": "醇厚奶香",
+      "family": "dairy_sweet",
+      "family_zh": "奶香焦糖系",
+      "color": "#D4943A",
+      "count": 144,
+      "share": 0.8623,
+      "top_partners_lift": [
+        {
+          "id": "cheese",
+          "name_zh": "丝滑芝士",
+          "raw_count": 15,
+          "lift": 1.087
+        },
+        {
+          "id": "chocolate_cocoa",
+          "name_zh": "醇苦可可",
+          "raw_count": 24,
+          "lift": 1.071
+        },
+        {
+          "id": "berry",
+          "name_zh": "浆果酸甜",
+          "raw_count": 29,
+          "lift": 1.051
+        }
+      ],
+      "top_partners_raw": [
+        {
+          "id": "warm_spice",
+          "name_zh": "肉桂暖香",
+          "raw_count": 57,
+          "lift": 0.987
+        },
+        {
+          "id": "vanilla",
+          "name_zh": "香草清甜",
+          "raw_count": 56,
+          "lift": 0.999
+        },
+        {
+          "id": "caramel_honey",
+          "name_zh": "焦糖蜜香",
+          "raw_count": 51,
+          "lift": 1.02
+        }
+      ]
+    },
+    {
+      "id": "cheese",
+      "name_zh": "丝滑芝士",
+      "family": "dairy_sweet",
+      "family_zh": "奶香焦糖系",
+      "color": "#D4943A",
+      "count": 16,
+      "share": 0.0958,
+      "top_partners_lift": [
+        {
+          "id": "citrus",
+          "name_zh": "柑橘果酸",
+          "raw_count": 8,
+          "lift": 1.988
+        },
+        {
+          "id": "nut_seed",
+          "name_zh": "烘焙坚果",
+          "raw_count": 8,
+          "lift": 1.856
+        },
+        {
+          "id": "coffee_liqueur",
+          "name_zh": "咖啡微醺",
+          "raw_count": 2,
+          "lift": 1.228
+        }
+      ],
+      "top_partners_raw": [
+        {
+          "id": "dairy_cream",
+          "name_zh": "醇厚奶香",
+          "raw_count": 15,
+          "lift": 1.087
+        },
+        {
+          "id": "citrus",
+          "name_zh": "柑橘果酸",
+          "raw_count": 8,
+          "lift": 1.988
+        },
+        {
+          "id": "nut_seed",
+          "name_zh": "烘焙坚果",
+          "raw_count": 8,
+          "lift": 1.856
+        }
+      ]
+    },
+    {
+      "id": "vanilla",
+      "name_zh": "香草清甜",
+      "family": "dairy_sweet",
+      "family_zh": "奶香焦糖系",
+      "color": "#D4943A",
+      "count": 65,
+      "share": 0.3892,
+      "top_partners_lift": [
+        {
+          "id": "tropical_coconut",
+          "name_zh": "热带椰香",
+          "raw_count": 14,
+          "lift": 1.285
+        },
+        {
+          "id": "caramel_honey",
+          "name_zh": "焦糖蜜香",
+          "raw_count": 25,
+          "lift": 1.107
+        },
+        {
+          "id": "coffee_liqueur",
+          "name_zh": "咖啡微醺",
+          "raw_count": 7,
+          "lift": 1.058
+        }
+      ],
+      "top_partners_raw": [
+        {
+          "id": "dairy_cream",
+          "name_zh": "醇厚奶香",
+          "raw_count": 56,
+          "lift": 0.999
+        },
+        {
+          "id": "caramel_honey",
+          "name_zh": "焦糖蜜香",
+          "raw_count": 25,
+          "lift": 1.107
+        },
+        {
+          "id": "warm_spice",
+          "name_zh": "肉桂暖香",
+          "raw_count": 23,
+          "lift": 0.882
+        }
+      ]
+    },
+    {
+      "id": "caramel_honey",
+      "name_zh": "焦糖蜜香",
+      "family": "dairy_sweet",
+      "family_zh": "奶香焦糖系",
+      "color": "#D4943A",
+      "count": 58,
+      "share": 0.3473,
+      "top_partners_lift": [
+        {
+          "id": "orchard_dried",
+          "name_zh": "果园干果",
+          "raw_count": 28,
+          "lift": 1.581
+        },
+        {
+          "id": "coffee_liqueur",
+          "name_zh": "咖啡微醺",
+          "raw_count": 8,
+          "lift": 1.355
+        },
+        {
+          "id": "chocolate_cocoa",
+          "name_zh": "醇苦可可",
+          "raw_count": 11,
+          "lift": 1.218
+        }
+      ],
+      "top_partners_raw": [
+        {
+          "id": "dairy_cream",
+          "name_zh": "醇厚奶香",
+          "raw_count": 51,
+          "lift": 1.02
+        },
+        {
+          "id": "orchard_dried",
+          "name_zh": "果园干果",
+          "raw_count": 28,
+          "lift": 1.581
+        },
+        {
+          "id": "warm_spice",
+          "name_zh": "肉桂暖香",
+          "raw_count": 27,
+          "lift": 1.16
+        }
+      ]
+    },
+    {
+      "id": "chocolate_cocoa",
+      "name_zh": "醇苦可可",
+      "family": "spice_cocoa_nut",
+      "family_zh": "香料可可坚果系",
+      "color": "#548C73",
+      "count": 26,
+      "share": 0.1557,
+      "top_partners_lift": [
+        {
+          "id": "caramel_honey",
+          "name_zh": "焦糖蜜香",
+          "raw_count": 11,
+          "lift": 1.218
+        },
+        {
+          "id": "tropical_coconut",
+          "name_zh": "热带椰香",
+          "raw_count": 5,
+          "lift": 1.147
+        },
+        {
+          "id": "nut_seed",
+          "name_zh": "烘焙坚果",
+          "raw_count": 8,
+          "lift": 1.142
+        }
+      ],
+      "top_partners_raw": [
+        {
+          "id": "dairy_cream",
+          "name_zh": "醇厚奶香",
+          "raw_count": 24,
+          "lift": 1.071
+        },
+        {
+          "id": "caramel_honey",
+          "name_zh": "焦糖蜜香",
+          "raw_count": 11,
+          "lift": 1.218
+        },
+        {
+          "id": "vanilla",
+          "name_zh": "香草清甜",
+          "raw_count": 10,
+          "lift": 0.988
+        }
+      ]
+    },
+    {
+      "id": "warm_spice",
+      "name_zh": "肉桂暖香",
+      "family": "spice_cocoa_nut",
+      "family_zh": "香料可可坚果系",
+      "color": "#548C73",
+      "count": 67,
+      "share": 0.4012,
+      "top_partners_lift": [
+        {
+          "id": "coffee_liqueur",
+          "name_zh": "咖啡微醺",
+          "raw_count": 11,
+          "lift": 1.613
+        },
+        {
+          "id": "orchard_dried",
+          "name_zh": "果园干果",
+          "raw_count": 25,
+          "lift": 1.222
+        },
+        {
+          "id": "caramel_honey",
+          "name_zh": "焦糖蜜香",
+          "raw_count": 27,
+          "lift": 1.16
+        }
+      ],
+      "top_partners_raw": [
+        {
+          "id": "dairy_cream",
+          "name_zh": "醇厚奶香",
+          "raw_count": 57,
+          "lift": 0.987
+        },
+        {
+          "id": "caramel_honey",
+          "name_zh": "焦糖蜜香",
+          "raw_count": 27,
+          "lift": 1.16
+        },
+        {
+          "id": "orchard_dried",
+          "name_zh": "果园干果",
+          "raw_count": 25,
+          "lift": 1.222
+        }
+      ]
+    },
+    {
+      "id": "nut_seed",
+      "name_zh": "烘焙坚果",
+      "family": "spice_cocoa_nut",
+      "family_zh": "香料可可坚果系",
+      "color": "#548C73",
+      "count": 45,
+      "share": 0.2695,
+      "top_partners_lift": [
+        {
+          "id": "cheese",
+          "name_zh": "丝滑芝士",
+          "raw_count": 8,
+          "lift": 1.856
+        },
+        {
+          "id": "citrus",
+          "name_zh": "柑橘果酸",
+          "raw_count": 15,
+          "lift": 1.325
+        },
+        {
+          "id": "berry",
+          "name_zh": "浆果酸甜",
+          "raw_count": 11,
+          "lift": 1.276
+        }
+      ],
+      "top_partners_raw": [
+        {
+          "id": "dairy_cream",
+          "name_zh": "醇厚奶香",
+          "raw_count": 39,
+          "lift": 1.005
+        },
+        {
+          "id": "vanilla",
+          "name_zh": "香草清甜",
+          "raw_count": 17,
+          "lift": 0.971
+        },
+        {
+          "id": "citrus",
+          "name_zh": "柑橘果酸",
+          "raw_count": 15,
+          "lift": 1.325
+        }
+      ]
+    },
+    {
+      "id": "coffee_liqueur",
+      "name_zh": "咖啡微醺",
+      "family": "spice_cocoa_nut",
+      "family_zh": "香料可可坚果系",
+      "color": "#548C73",
+      "count": 17,
+      "share": 0.1018,
+      "top_partners_lift": [
+        {
+          "id": "orchard_dried",
+          "name_zh": "果园干果",
+          "raw_count": 9,
+          "lift": 1.734
+        },
+        {
+          "id": "citrus",
+          "name_zh": "柑橘果酸",
+          "raw_count": 7,
+          "lift": 1.637
+        },
+        {
+          "id": "warm_spice",
+          "name_zh": "肉桂暖香",
+          "raw_count": 11,
+          "lift": 1.613
+        }
+      ],
+      "top_partners_raw": [
+        {
+          "id": "dairy_cream",
+          "name_zh": "醇厚奶香",
+          "raw_count": 13,
+          "lift": 0.887
+        },
+        {
+          "id": "warm_spice",
+          "name_zh": "肉桂暖香",
+          "raw_count": 11,
+          "lift": 1.613
+        },
+        {
+          "id": "orchard_dried",
+          "name_zh": "果园干果",
+          "raw_count": 9,
+          "lift": 1.734
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": "citrus",
+      "target": "berry",
+      "raw_count": 12,
+      "expected_count": 8.05,
+      "lift": 1.491,
+      "pmi": 0.576,
+      "jaccard": 0.194,
+      "fisher_p": 0.06192,
+      "significant_05": false
+    },
+    {
+      "source": "citrus",
+      "target": "orchard_dried",
+      "raw_count": 14,
+      "expected_count": 12.83,
+      "lift": 1.092,
+      "pmi": 0.126,
+      "jaccard": 0.177,
+      "fisher_p": 0.39271,
+      "significant_05": false
+    },
+    {
+      "source": "citrus",
+      "target": "tropical_coconut",
+      "raw_count": 4,
+      "expected_count": 7.04,
+      "lift": 0.568,
+      "pmi": -0.816,
+      "jaccard": 0.061,
+      "fisher_p": 0.96086,
+      "significant_05": false
+    },
+    {
+      "source": "citrus",
+      "target": "dairy_cream",
+      "raw_count": 33,
+      "expected_count": 36.22,
+      "lift": 0.911,
+      "pmi": -0.134,
+      "jaccard": 0.216,
+      "fisher_p": 0.96883,
+      "significant_05": false
+    },
+    {
+      "source": "citrus",
+      "target": "cheese",
+      "raw_count": 8,
+      "expected_count": 4.02,
+      "lift": 1.988,
+      "pmi": 0.991,
+      "jaccard": 0.16,
+      "fisher_p": 0.0219,
+      "significant_05": true
+    },
+    {
+      "source": "citrus",
+      "target": "vanilla",
+      "raw_count": 12,
+      "expected_count": 16.35,
+      "lift": 0.734,
+      "pmi": -0.446,
+      "jaccard": 0.126,
+      "fisher_p": 0.96355,
+      "significant_05": false
+    },
+    {
+      "source": "citrus",
+      "target": "caramel_honey",
+      "raw_count": 14,
+      "expected_count": 14.59,
+      "lift": 0.96,
+      "pmi": -0.059,
+      "jaccard": 0.163,
+      "fisher_p": 0.65489,
+      "significant_05": false
+    },
+    {
+      "source": "citrus",
+      "target": "chocolate_cocoa",
+      "raw_count": 3,
+      "expected_count": 6.54,
+      "lift": 0.459,
+      "pmi": -1.124,
+      "jaccard": 0.046,
+      "fisher_p": 0.98285,
+      "significant_05": false
+    },
+    {
+      "source": "citrus",
+      "target": "warm_spice",
+      "raw_count": 18,
+      "expected_count": 16.85,
+      "lift": 1.068,
+      "pmi": 0.095,
+      "jaccard": 0.198,
+      "fisher_p": 0.40446,
+      "significant_05": false
+    },
+    {
+      "source": "citrus",
+      "target": "nut_seed",
+      "raw_count": 15,
+      "expected_count": 11.32,
+      "lift": 1.325,
+      "pmi": 0.406,
+      "jaccard": 0.208,
+      "fisher_p": 0.10175,
+      "significant_05": false
+    },
+    {
+      "source": "citrus",
+      "target": "coffee_liqueur",
+      "raw_count": 7,
+      "expected_count": 4.28,
+      "lift": 1.637,
+      "pmi": 0.711,
+      "jaccard": 0.135,
+      "fisher_p": 0.09805,
+      "significant_05": false
+    },
+    {
+      "source": "berry",
+      "target": "orchard_dried",
+      "raw_count": 12,
+      "expected_count": 9.77,
+      "lift": 1.228,
+      "pmi": 0.296,
+      "jaccard": 0.169,
+      "fisher_p": 0.22818,
+      "significant_05": false
+    },
+    {
+      "source": "berry",
+      "target": "tropical_coconut",
+      "raw_count": 2,
+      "expected_count": 5.37,
+      "lift": 0.373,
+      "pmi": -1.424,
+      "jaccard": 0.034,
+      "fisher_p": 0.98696,
+      "significant_05": false
+    },
+    {
+      "source": "berry",
+      "target": "dairy_cream",
+      "raw_count": 29,
+      "expected_count": 27.59,
+      "lift": 1.051,
+      "pmi": 0.072,
+      "jaccard": 0.197,
+      "fisher_p": 0.31473,
+      "significant_05": false
+    },
+    {
+      "source": "berry",
+      "target": "cheese",
+      "raw_count": 3,
+      "expected_count": 3.07,
+      "lift": 0.979,
+      "pmi": -0.031,
+      "jaccard": 0.067,
+      "fisher_p": 0.62713,
+      "significant_05": false
+    },
+    {
+      "source": "berry",
+      "target": "vanilla",
+      "raw_count": 10,
+      "expected_count": 12.46,
+      "lift": 0.803,
+      "pmi": -0.317,
+      "jaccard": 0.115,
+      "fisher_p": 0.88426,
+      "significant_05": false
+    },
+    {
+      "source": "berry",
+      "target": "caramel_honey",
+      "raw_count": 10,
+      "expected_count": 11.11,
+      "lift": 0.9,
+      "pmi": -0.152,
+      "jaccard": 0.125,
+      "fisher_p": 0.74478,
+      "significant_05": false
+    },
+    {
+      "source": "berry",
+      "target": "chocolate_cocoa",
+      "raw_count": 4,
+      "expected_count": 4.98,
+      "lift": 0.803,
+      "pmi": -0.317,
+      "jaccard": 0.074,
+      "fisher_p": 0.78465,
+      "significant_05": false
+    },
+    {
+      "source": "berry",
+      "target": "warm_spice",
+      "raw_count": 14,
+      "expected_count": 12.84,
+      "lift": 1.09,
+      "pmi": 0.125,
+      "jaccard": 0.165,
+      "fisher_p": 0.39256,
+      "significant_05": false
+    },
+    {
+      "source": "berry",
+      "target": "nut_seed",
+      "raw_count": 11,
+      "expected_count": 8.62,
+      "lift": 1.276,
+      "pmi": 0.351,
+      "jaccard": 0.167,
+      "fisher_p": 0.20094,
+      "significant_05": false
+    },
+    {
+      "source": "berry",
+      "target": "coffee_liqueur",
+      "raw_count": 4,
+      "expected_count": 3.26,
+      "lift": 1.228,
+      "pmi": 0.296,
+      "jaccard": 0.089,
+      "fisher_p": 0.41664,
+      "significant_05": false
+    },
+    {
+      "source": "orchard_dried",
+      "target": "tropical_coconut",
+      "raw_count": 6,
+      "expected_count": 8.55,
+      "lift": 0.702,
+      "pmi": -0.511,
+      "jaccard": 0.082,
+      "fisher_p": 0.91843,
+      "significant_05": false
+    },
+    {
+      "source": "orchard_dried",
+      "target": "dairy_cream",
+      "raw_count": 46,
+      "expected_count": 43.98,
+      "lift": 1.046,
+      "pmi": 0.065,
+      "jaccard": 0.309,
+      "fisher_p": 0.23241,
+      "significant_05": false
+    },
+    {
+      "source": "orchard_dried",
+      "target": "cheese",
+      "raw_count": 4,
+      "expected_count": 4.89,
+      "lift": 0.819,
+      "pmi": -0.289,
+      "jaccard": 0.063,
+      "fisher_p": 0.78154,
+      "significant_05": false
+    },
+    {
+      "source": "orchard_dried",
+      "target": "vanilla",
+      "raw_count": 17,
+      "expected_count": 19.85,
+      "lift": 0.856,
+      "pmi": -0.224,
+      "jaccard": 0.172,
+      "fisher_p": 0.87626,
+      "significant_05": false
+    },
+    {
+      "source": "orchard_dried",
+      "target": "caramel_honey",
+      "raw_count": 28,
+      "expected_count": 17.71,
+      "lift": 1.581,
+      "pmi": 0.661,
+      "jaccard": 0.346,
+      "fisher_p": 0.00032,
+      "significant_05": true
+    },
+    {
+      "source": "orchard_dried",
+      "target": "chocolate_cocoa",
+      "raw_count": 4,
+      "expected_count": 7.94,
+      "lift": 0.504,
+      "pmi": -0.989,
+      "jaccard": 0.055,
+      "fisher_p": 0.98467,
+      "significant_05": false
+    },
+    {
+      "source": "orchard_dried",
+      "target": "warm_spice",
+      "raw_count": 25,
+      "expected_count": 20.46,
+      "lift": 1.222,
+      "pmi": 0.289,
+      "jaccard": 0.269,
+      "fisher_p": 0.08354,
+      "significant_05": false
+    },
+    {
+      "source": "orchard_dried",
+      "target": "nut_seed",
+      "raw_count": 15,
+      "expected_count": 13.74,
+      "lift": 1.092,
+      "pmi": 0.126,
+      "jaccard": 0.185,
+      "fisher_p": 0.38324,
+      "significant_05": false
+    },
+    {
+      "source": "orchard_dried",
+      "target": "coffee_liqueur",
+      "raw_count": 9,
+      "expected_count": 5.19,
+      "lift": 1.734,
+      "pmi": 0.794,
+      "jaccard": 0.153,
+      "fisher_p": 0.03648,
+      "significant_05": true
+    },
+    {
+      "source": "tropical_coconut",
+      "target": "dairy_cream",
+      "raw_count": 21,
+      "expected_count": 24.14,
+      "lift": 0.87,
+      "pmi": -0.201,
+      "jaccard": 0.139,
+      "fisher_p": 0.98069,
+      "significant_05": false
+    },
+    {
+      "source": "tropical_coconut",
+      "target": "vanilla",
+      "raw_count": 14,
+      "expected_count": 10.9,
+      "lift": 1.285,
+      "pmi": 0.361,
+      "jaccard": 0.177,
+      "fisher_p": 0.13485,
+      "significant_05": false
+    },
+    {
+      "source": "tropical_coconut",
+      "target": "caramel_honey",
+      "raw_count": 10,
+      "expected_count": 9.72,
+      "lift": 1.028,
+      "pmi": 0.04,
+      "jaccard": 0.132,
+      "fisher_p": 0.5329,
+      "significant_05": false
+    },
+    {
+      "source": "tropical_coconut",
+      "target": "chocolate_cocoa",
+      "raw_count": 5,
+      "expected_count": 4.36,
+      "lift": 1.147,
+      "pmi": 0.198,
+      "jaccard": 0.102,
+      "fisher_p": 0.4504,
+      "significant_05": false
+    },
+    {
+      "source": "tropical_coconut",
+      "target": "warm_spice",
+      "raw_count": 12,
+      "expected_count": 11.23,
+      "lift": 1.068,
+      "pmi": 0.095,
+      "jaccard": 0.145,
+      "fisher_p": 0.45159,
+      "significant_05": false
+    },
+    {
+      "source": "tropical_coconut",
+      "target": "nut_seed",
+      "raw_count": 4,
+      "expected_count": 7.54,
+      "lift": 0.53,
+      "pmi": -0.916,
+      "jaccard": 0.058,
+      "fisher_p": 0.97609,
+      "significant_05": false
+    },
+    {
+      "source": "tropical_coconut",
+      "target": "coffee_liqueur",
+      "raw_count": 1,
+      "expected_count": 2.85,
+      "lift": 0.351,
+      "pmi": -1.511,
+      "jaccard": 0.023,
+      "fisher_p": 0.963,
+      "significant_05": false
+    },
+    {
+      "source": "dairy_cream",
+      "target": "cheese",
+      "raw_count": 15,
+      "expected_count": 13.8,
+      "lift": 1.087,
+      "pmi": 0.121,
+      "jaccard": 0.103,
+      "fisher_p": 0.31817,
+      "significant_05": false
+    },
+    {
+      "source": "dairy_cream",
+      "target": "vanilla",
+      "raw_count": 56,
+      "expected_count": 56.05,
+      "lift": 0.999,
+      "pmi": -0.001,
+      "jaccard": 0.366,
+      "fisher_p": 0.60388,
+      "significant_05": false
+    },
+    {
+      "source": "dairy_cream",
+      "target": "caramel_honey",
+      "raw_count": 51,
+      "expected_count": 50.01,
+      "lift": 1.02,
+      "pmi": 0.028,
+      "jaccard": 0.338,
+      "fisher_p": 0.41585,
+      "significant_05": false
+    },
+    {
+      "source": "dairy_cream",
+      "target": "chocolate_cocoa",
+      "raw_count": 24,
+      "expected_count": 22.42,
+      "lift": 1.071,
+      "pmi": 0.098,
+      "jaccard": 0.164,
+      "fisher_p": 0.26236,
+      "significant_05": false
+    },
+    {
+      "source": "dairy_cream",
+      "target": "warm_spice",
+      "raw_count": 57,
+      "expected_count": 57.77,
+      "lift": 0.987,
+      "pmi": -0.019,
+      "jaccard": 0.37,
+      "fisher_p": 0.72214,
+      "significant_05": false
+    },
+    {
+      "source": "dairy_cream",
+      "target": "nut_seed",
+      "raw_count": 39,
+      "expected_count": 38.8,
+      "lift": 1.005,
+      "pmi": 0.007,
+      "jaccard": 0.26,
+      "fisher_p": 0.57168,
+      "significant_05": false
+    },
+    {
+      "source": "dairy_cream",
+      "target": "coffee_liqueur",
+      "raw_count": 13,
+      "expected_count": 14.66,
+      "lift": 0.887,
+      "pmi": -0.173,
+      "jaccard": 0.088,
+      "fisher_p": 0.93716,
+      "significant_05": false
+    },
+    {
+      "source": "cheese",
+      "target": "vanilla",
+      "raw_count": 6,
+      "expected_count": 6.23,
+      "lift": 0.963,
+      "pmi": -0.054,
+      "jaccard": 0.08,
+      "fisher_p": 0.6467,
+      "significant_05": false
+    },
+    {
+      "source": "cheese",
+      "target": "caramel_honey",
+      "raw_count": 6,
+      "expected_count": 5.56,
+      "lift": 1.08,
+      "pmi": 0.111,
+      "jaccard": 0.088,
+      "fisher_p": 0.50312,
+      "significant_05": false
+    },
+    {
+      "source": "cheese",
+      "target": "chocolate_cocoa",
+      "raw_count": 2,
+      "expected_count": 2.49,
+      "lift": 0.803,
+      "pmi": -0.317,
+      "jaccard": 0.05,
+      "fisher_p": 0.75116,
+      "significant_05": false
+    },
+    {
+      "source": "cheese",
+      "target": "warm_spice",
+      "raw_count": 5,
+      "expected_count": 6.42,
+      "lift": 0.779,
+      "pmi": -0.36,
+      "jaccard": 0.064,
+      "fisher_p": 0.84853,
+      "significant_05": false
+    },
+    {
+      "source": "cheese",
+      "target": "nut_seed",
+      "raw_count": 8,
+      "expected_count": 4.31,
+      "lift": 1.856,
+      "pmi": 0.892,
+      "jaccard": 0.151,
+      "fisher_p": 0.03388,
+      "significant_05": true
+    },
+    {
+      "source": "cheese",
+      "target": "coffee_liqueur",
+      "raw_count": 2,
+      "expected_count": 1.63,
+      "lift": 1.228,
+      "pmi": 0.296,
+      "jaccard": 0.065,
+      "fisher_p": 0.5041,
+      "significant_05": false
+    },
+    {
+      "source": "vanilla",
+      "target": "caramel_honey",
+      "raw_count": 25,
+      "expected_count": 22.57,
+      "lift": 1.107,
+      "pmi": 0.147,
+      "jaccard": 0.255,
+      "fisher_p": 0.2599,
+      "significant_05": false
+    },
+    {
+      "source": "vanilla",
+      "target": "chocolate_cocoa",
+      "raw_count": 10,
+      "expected_count": 10.12,
+      "lift": 0.988,
+      "pmi": -0.017,
+      "jaccard": 0.123,
+      "fisher_p": 0.60259,
+      "significant_05": false
+    },
+    {
+      "source": "vanilla",
+      "target": "warm_spice",
+      "raw_count": 23,
+      "expected_count": 26.08,
+      "lift": 0.882,
+      "pmi": -0.181,
+      "jaccard": 0.211,
+      "fisher_p": 0.87689,
+      "significant_05": false
+    },
+    {
+      "source": "vanilla",
+      "target": "nut_seed",
+      "raw_count": 17,
+      "expected_count": 17.51,
+      "lift": 0.971,
+      "pmi": -0.043,
+      "jaccard": 0.183,
+      "fisher_p": 0.63957,
+      "significant_05": false
+    },
+    {
+      "source": "vanilla",
+      "target": "coffee_liqueur",
+      "raw_count": 7,
+      "expected_count": 6.62,
+      "lift": 1.058,
+      "pmi": 0.081,
+      "jaccard": 0.093,
+      "fisher_p": 0.51802,
+      "significant_05": false
+    },
+    {
+      "source": "caramel_honey",
+      "target": "chocolate_cocoa",
+      "raw_count": 11,
+      "expected_count": 9.03,
+      "lift": 1.218,
+      "pmi": 0.285,
+      "jaccard": 0.151,
+      "fisher_p": 0.25233,
+      "significant_05": false
+    },
+    {
+      "source": "caramel_honey",
+      "target": "warm_spice",
+      "raw_count": 27,
+      "expected_count": 23.27,
+      "lift": 1.16,
+      "pmi": 0.215,
+      "jaccard": 0.276,
+      "fisher_p": 0.14211,
+      "significant_05": false
+    },
+    {
+      "source": "caramel_honey",
+      "target": "nut_seed",
+      "raw_count": 15,
+      "expected_count": 15.63,
+      "lift": 0.96,
+      "pmi": -0.059,
+      "jaccard": 0.17,
+      "fisher_p": 0.65754,
+      "significant_05": false
+    },
+    {
+      "source": "caramel_honey",
+      "target": "coffee_liqueur",
+      "raw_count": 8,
+      "expected_count": 5.9,
+      "lift": 1.355,
+      "pmi": 0.438,
+      "jaccard": 0.119,
+      "fisher_p": 0.19405,
+      "significant_05": false
+    },
+    {
+      "source": "chocolate_cocoa",
+      "target": "warm_spice",
+      "raw_count": 6,
+      "expected_count": 10.43,
+      "lift": 0.575,
+      "pmi": -0.798,
+      "jaccard": 0.069,
+      "fisher_p": 0.98639,
+      "significant_05": false
+    },
+    {
+      "source": "chocolate_cocoa",
+      "target": "nut_seed",
+      "raw_count": 8,
+      "expected_count": 7.01,
+      "lift": 1.142,
+      "pmi": 0.191,
+      "jaccard": 0.127,
+      "fisher_p": 0.39687,
+      "significant_05": false
+    },
+    {
+      "source": "chocolate_cocoa",
+      "target": "coffee_liqueur",
+      "raw_count": 1,
+      "expected_count": 2.65,
+      "lift": 0.378,
+      "pmi": -1.404,
+      "jaccard": 0.024,
+      "fisher_p": 0.95211,
+      "significant_05": false
+    },
+    {
+      "source": "warm_spice",
+      "target": "nut_seed",
+      "raw_count": 14,
+      "expected_count": 18.05,
+      "lift": 0.775,
+      "pmi": -0.367,
+      "jaccard": 0.143,
+      "fisher_p": 0.94873,
+      "significant_05": false
+    },
+    {
+      "source": "warm_spice",
+      "target": "coffee_liqueur",
+      "raw_count": 11,
+      "expected_count": 6.82,
+      "lift": 1.613,
+      "pmi": 0.69,
+      "jaccard": 0.151,
+      "fisher_p": 0.02839,
+      "significant_05": true
+    },
+    {
+      "source": "nut_seed",
+      "target": "coffee_liqueur",
+      "raw_count": 5,
+      "expected_count": 4.58,
+      "lift": 1.092,
+      "pmi": 0.126,
+      "jaccard": 0.088,
+      "fisher_p": 0.50394,
+      "significant_05": false
+    }
+  ],
+  "ingredient_network": {
+    "total_recipes": 167,
+    "nodes": [
+      {
+        "id": "ing_butter_cream",
+        "name_zh": "黄油/奶油",
+        "family": "dairy_sweet",
+        "family_zh": "奶香焦糖系",
+        "color": "#D4943A",
+        "count": 123,
+        "share": 0.7365,
+        "top_partners_lift": [
+          {
+            "id": "ing_cheese_yogurt",
+            "name_zh": "芝士/酸奶",
+            "raw_count": 17,
+            "lift": 1.215
+          },
+          {
+            "id": "ing_chocolate",
+            "name_zh": "黑巧/可可",
+            "raw_count": 23,
+            "lift": 1.201
+          },
+          {
+            "id": "ing_berry",
+            "name_zh": "草莓/浆果",
+            "raw_count": 27,
+            "lift": 1.146
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 87,
+            "lift": 1.114
+          },
+          {
+            "id": "ing_milk_condensed",
+            "name_zh": "牛奶/炼乳",
+            "raw_count": 63,
+            "lift": 1.018
+          },
+          {
+            "id": "ing_vanilla",
+            "name_zh": "香草",
+            "raw_count": 49,
+            "lift": 1.024
+          }
+        ]
+      },
+      {
+        "id": "ing_milk_condensed",
+        "name_zh": "牛奶/炼乳",
+        "family": "dairy_sweet",
+        "family_zh": "奶香焦糖系",
+        "color": "#D4943A",
+        "count": 84,
+        "share": 0.503,
+        "top_partners_lift": [
+          {
+            "id": "ing_coconut",
+            "name_zh": "椰浆/椰蓉",
+            "raw_count": 13,
+            "lift": 1.36
+          },
+          {
+            "id": "ing_chocolate",
+            "name_zh": "黑巧/可可",
+            "raw_count": 16,
+            "lift": 1.223
+          },
+          {
+            "id": "ing_dried_fruit",
+            "name_zh": "葡萄干/椰枣",
+            "raw_count": 20,
+            "lift": 1.075
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 63,
+            "lift": 1.018
+          },
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 56,
+            "lift": 1.05
+          },
+          {
+            "id": "ing_vanilla",
+            "name_zh": "香草",
+            "raw_count": 34,
+            "lift": 1.04
+          }
+        ]
+      },
+      {
+        "id": "ing_egg",
+        "name_zh": "鸡蛋",
+        "family": "dairy_sweet",
+        "family_zh": "奶香焦糖系",
+        "color": "#D4943A",
+        "count": 106,
+        "share": 0.6347,
+        "top_partners_lift": [
+          {
+            "id": "ing_nuts",
+            "name_zh": "杏仁/坚果",
+            "raw_count": 32,
+            "lift": 1.146
+          },
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 87,
+            "lift": 1.114
+          },
+          {
+            "id": "ing_milk_condensed",
+            "name_zh": "牛奶/炼乳",
+            "raw_count": 56,
+            "lift": 1.05
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 87,
+            "lift": 1.114
+          },
+          {
+            "id": "ing_milk_condensed",
+            "name_zh": "牛奶/炼乳",
+            "raw_count": 56,
+            "lift": 1.05
+          },
+          {
+            "id": "ing_vanilla",
+            "name_zh": "香草",
+            "raw_count": 40,
+            "lift": 0.97
+          }
+        ]
+      },
+      {
+        "id": "ing_vanilla",
+        "name_zh": "香草",
+        "family": "dairy_sweet",
+        "family_zh": "奶香焦糖系",
+        "color": "#D4943A",
+        "count": 65,
+        "share": 0.3892,
+        "top_partners_lift": [
+          {
+            "id": "ing_tropical_fruit",
+            "name_zh": "香蕉/芒果",
+            "raw_count": 6,
+            "lift": 1.285
+          },
+          {
+            "id": "ing_honey_caramel",
+            "name_zh": "蜂蜜/焦糖",
+            "raw_count": 25,
+            "lift": 1.212
+          },
+          {
+            "id": "ing_cheese_yogurt",
+            "name_zh": "芝士/酸奶",
+            "raw_count": 8,
+            "lift": 1.082
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 49,
+            "lift": 1.024
+          },
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 40,
+            "lift": 0.97
+          },
+          {
+            "id": "ing_milk_condensed",
+            "name_zh": "牛奶/炼乳",
+            "raw_count": 34,
+            "lift": 1.04
+          }
+        ]
+      },
+      {
+        "id": "ing_honey_caramel",
+        "name_zh": "蜂蜜/焦糖",
+        "family": "dairy_sweet",
+        "family_zh": "奶香焦糖系",
+        "color": "#D4943A",
+        "count": 53,
+        "share": 0.3174,
+        "top_partners_lift": [
+          {
+            "id": "ing_dried_fruit",
+            "name_zh": "葡萄干/椰枣",
+            "raw_count": 23,
+            "lift": 1.959
+          },
+          {
+            "id": "ing_cinnamon_spice",
+            "name_zh": "肉桂/豆蔻",
+            "raw_count": 26,
+            "lift": 1.321
+          },
+          {
+            "id": "ing_coffee_liqueur",
+            "name_zh": "咖啡/朗姆酒",
+            "raw_count": 7,
+            "lift": 1.297
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 43,
+            "lift": 1.102
+          },
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 35,
+            "lift": 1.04
+          },
+          {
+            "id": "ing_cinnamon_spice",
+            "name_zh": "肉桂/豆蔻",
+            "raw_count": 26,
+            "lift": 1.321
+          }
+        ]
+      },
+      {
+        "id": "ing_cheese_yogurt",
+        "name_zh": "芝士/酸奶",
+        "family": "dairy_sweet",
+        "family_zh": "奶香焦糖系",
+        "color": "#D4943A",
+        "count": 19,
+        "share": 0.1138,
+        "top_partners_lift": [
+          {
+            "id": "ing_citrus",
+            "name_zh": "柠檬/橙",
+            "raw_count": 9,
+            "lift": 1.978
+          },
+          {
+            "id": "ing_nuts",
+            "name_zh": "杏仁/坚果",
+            "raw_count": 9,
+            "lift": 1.798
+          },
+          {
+            "id": "ing_berry",
+            "name_zh": "草莓/浆果",
+            "raw_count": 5,
+            "lift": 1.373
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 17,
+            "lift": 1.215
+          },
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 12,
+            "lift": 0.995
+          },
+          {
+            "id": "ing_citrus",
+            "name_zh": "柠檬/橙",
+            "raw_count": 9,
+            "lift": 1.978
+          }
+        ]
+      },
+      {
+        "id": "ing_citrus",
+        "name_zh": "柠檬/橙",
+        "family": "fruit",
+        "family_zh": "果香系",
+        "color": "#D96B78",
+        "count": 40,
+        "share": 0.2395,
+        "top_partners_lift": [
+          {
+            "id": "ing_cheese_yogurt",
+            "name_zh": "芝士/酸奶",
+            "raw_count": 9,
+            "lift": 1.978
+          },
+          {
+            "id": "ing_apple_pear",
+            "name_zh": "苹果/桃梨",
+            "raw_count": 6,
+            "lift": 1.474
+          },
+          {
+            "id": "ing_coffee_liqueur",
+            "name_zh": "咖啡/朗姆酒",
+            "raw_count": 6,
+            "lift": 1.474
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 27,
+            "lift": 0.916
+          },
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 25,
+            "lift": 0.985
+          },
+          {
+            "id": "ing_cinnamon_spice",
+            "name_zh": "肉桂/豆蔻",
+            "raw_count": 16,
+            "lift": 1.077
+          }
+        ]
+      },
+      {
+        "id": "ing_berry",
+        "name_zh": "草莓/浆果",
+        "family": "fruit",
+        "family_zh": "果香系",
+        "color": "#D96B78",
+        "count": 32,
+        "share": 0.1916,
+        "top_partners_lift": [
+          {
+            "id": "ing_dried_fruit",
+            "name_zh": "葡萄干/椰枣",
+            "raw_count": 11,
+            "lift": 1.552
+          },
+          {
+            "id": "ing_citrus",
+            "name_zh": "柠檬/橙",
+            "raw_count": 11,
+            "lift": 1.435
+          },
+          {
+            "id": "ing_cheese_yogurt",
+            "name_zh": "芝士/酸奶",
+            "raw_count": 5,
+            "lift": 1.373
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 27,
+            "lift": 1.146
+          },
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 21,
+            "lift": 1.034
+          },
+          {
+            "id": "ing_milk_condensed",
+            "name_zh": "牛奶/炼乳",
+            "raw_count": 14,
+            "lift": 0.87
+          }
+        ]
+      },
+      {
+        "id": "ing_apple_pear",
+        "name_zh": "苹果/桃梨",
+        "family": "fruit",
+        "family_zh": "果香系",
+        "color": "#D96B78",
+        "count": 17,
+        "share": 0.1018,
+        "top_partners_lift": [
+          {
+            "id": "ing_coffee_liqueur",
+            "name_zh": "咖啡/朗姆酒",
+            "raw_count": 5,
+            "lift": 2.889
+          },
+          {
+            "id": "ing_dried_fruit",
+            "name_zh": "葡萄干/椰枣",
+            "raw_count": 7,
+            "lift": 1.859
+          },
+          {
+            "id": "ing_citrus",
+            "name_zh": "柠檬/橙",
+            "raw_count": 6,
+            "lift": 1.474
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 14,
+            "lift": 1.118
+          },
+          {
+            "id": "ing_cinnamon_spice",
+            "name_zh": "肉桂/豆蔻",
+            "raw_count": 9,
+            "lift": 1.426
+          },
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 9,
+            "lift": 0.834
+          }
+        ]
+      },
+      {
+        "id": "ing_coconut",
+        "name_zh": "椰浆/椰蓉",
+        "family": "fruit",
+        "family_zh": "果香系",
+        "color": "#D96B78",
+        "count": 19,
+        "share": 0.1138,
+        "top_partners_lift": [
+          {
+            "id": "ing_tropical_fruit",
+            "name_zh": "香蕉/芒果",
+            "raw_count": 2,
+            "lift": 1.465
+          },
+          {
+            "id": "ing_milk_condensed",
+            "name_zh": "牛奶/炼乳",
+            "raw_count": 13,
+            "lift": 1.36
+          },
+          {
+            "id": "ing_chocolate",
+            "name_zh": "黑巧/可可",
+            "raw_count": 4,
+            "lift": 1.352
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_milk_condensed",
+            "name_zh": "牛奶/炼乳",
+            "raw_count": 13,
+            "lift": 1.36
+          },
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 12,
+            "lift": 0.858
+          },
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 9,
+            "lift": 0.746
+          }
+        ]
+      },
+      {
+        "id": "ing_tropical_fruit",
+        "name_zh": "香蕉/芒果",
+        "family": "fruit",
+        "family_zh": "果香系",
+        "color": "#D96B78",
+        "count": 12,
+        "share": 0.0719,
+        "top_partners_lift": [
+          {
+            "id": "ing_coconut",
+            "name_zh": "椰浆/椰蓉",
+            "raw_count": 2,
+            "lift": 1.465
+          },
+          {
+            "id": "ing_vanilla",
+            "name_zh": "香草",
+            "raw_count": 6,
+            "lift": 1.285
+          },
+          {
+            "id": "ing_cinnamon_spice",
+            "name_zh": "肉桂/豆蔻",
+            "raw_count": 4,
+            "lift": 0.898
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_vanilla",
+            "name_zh": "香草",
+            "raw_count": 6,
+            "lift": 1.285
+          },
+          {
+            "id": "ing_cinnamon_spice",
+            "name_zh": "肉桂/豆蔻",
+            "raw_count": 4,
+            "lift": 0.898
+          },
+          {
+            "id": "ing_milk_condensed",
+            "name_zh": "牛奶/炼乳",
+            "raw_count": 4,
+            "lift": 0.663
+          }
+        ]
+      },
+      {
+        "id": "ing_dried_fruit",
+        "name_zh": "葡萄干/椰枣",
+        "family": "fruit",
+        "family_zh": "果香系",
+        "color": "#D96B78",
+        "count": 37,
+        "share": 0.2216,
+        "top_partners_lift": [
+          {
+            "id": "ing_honey_caramel",
+            "name_zh": "蜂蜜/焦糖",
+            "raw_count": 23,
+            "lift": 1.959
+          },
+          {
+            "id": "ing_apple_pear",
+            "name_zh": "苹果/桃梨",
+            "raw_count": 7,
+            "lift": 1.859
+          },
+          {
+            "id": "ing_berry",
+            "name_zh": "草莓/浆果",
+            "raw_count": 11,
+            "lift": 1.552
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 29,
+            "lift": 1.064
+          },
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 24,
+            "lift": 1.022
+          },
+          {
+            "id": "ing_honey_caramel",
+            "name_zh": "蜂蜜/焦糖",
+            "raw_count": 23,
+            "lift": 1.959
+          }
+        ]
+      },
+      {
+        "id": "ing_chocolate",
+        "name_zh": "黑巧/可可",
+        "family": "spice_cocoa_nut",
+        "family_zh": "香料可可坚果系",
+        "color": "#548C73",
+        "count": 26,
+        "share": 0.1557,
+        "top_partners_lift": [
+          {
+            "id": "ing_coconut",
+            "name_zh": "椰浆/椰蓉",
+            "raw_count": 4,
+            "lift": 1.352
+          },
+          {
+            "id": "ing_milk_condensed",
+            "name_zh": "牛奶/炼乳",
+            "raw_count": 16,
+            "lift": 1.223
+          },
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 23,
+            "lift": 1.201
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 23,
+            "lift": 1.201
+          },
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 17,
+            "lift": 1.03
+          },
+          {
+            "id": "ing_milk_condensed",
+            "name_zh": "牛奶/炼乳",
+            "raw_count": 16,
+            "lift": 1.223
+          }
+        ]
+      },
+      {
+        "id": "ing_cinnamon_spice",
+        "name_zh": "肉桂/豆蔻",
+        "family": "spice_cocoa_nut",
+        "family_zh": "香料可可坚果系",
+        "color": "#548C73",
+        "count": 62,
+        "share": 0.3713,
+        "top_partners_lift": [
+          {
+            "id": "ing_coffee_liqueur",
+            "name_zh": "咖啡/朗姆酒",
+            "raw_count": 11,
+            "lift": 1.743
+          },
+          {
+            "id": "ing_apple_pear",
+            "name_zh": "苹果/桃梨",
+            "raw_count": 9,
+            "lift": 1.426
+          },
+          {
+            "id": "ing_dried_fruit",
+            "name_zh": "葡萄干/椰枣",
+            "raw_count": 19,
+            "lift": 1.383
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 45,
+            "lift": 0.985
+          },
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 38,
+            "lift": 0.966
+          },
+          {
+            "id": "ing_milk_condensed",
+            "name_zh": "牛奶/炼乳",
+            "raw_count": 33,
+            "lift": 1.058
+          }
+        ]
+      },
+      {
+        "id": "ing_nuts",
+        "name_zh": "杏仁/坚果",
+        "family": "spice_cocoa_nut",
+        "family_zh": "香料可可坚果系",
+        "color": "#548C73",
+        "count": 44,
+        "share": 0.2635,
+        "top_partners_lift": [
+          {
+            "id": "ing_cheese_yogurt",
+            "name_zh": "芝士/酸奶",
+            "raw_count": 9,
+            "lift": 1.798
+          },
+          {
+            "id": "ing_citrus",
+            "name_zh": "柠檬/橙",
+            "raw_count": 15,
+            "lift": 1.423
+          },
+          {
+            "id": "ing_apple_pear",
+            "name_zh": "苹果/桃梨",
+            "raw_count": 6,
+            "lift": 1.34
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 35,
+            "lift": 1.08
+          },
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 32,
+            "lift": 1.146
+          },
+          {
+            "id": "ing_vanilla",
+            "name_zh": "香草",
+            "raw_count": 16,
+            "lift": 0.934
+          }
+        ]
+      },
+      {
+        "id": "ing_coffee_liqueur",
+        "name_zh": "咖啡/朗姆酒",
+        "family": "spice_cocoa_nut",
+        "family_zh": "香料可可坚果系",
+        "color": "#548C73",
+        "count": 17,
+        "share": 0.1018,
+        "top_partners_lift": [
+          {
+            "id": "ing_apple_pear",
+            "name_zh": "苹果/桃梨",
+            "raw_count": 5,
+            "lift": 2.889
+          },
+          {
+            "id": "ing_cinnamon_spice",
+            "name_zh": "肉桂/豆蔻",
+            "raw_count": 11,
+            "lift": 1.743
+          },
+          {
+            "id": "ing_citrus",
+            "name_zh": "柠檬/橙",
+            "raw_count": 6,
+            "lift": 1.474
+          }
+        ],
+        "top_partners_raw": [
+          {
+            "id": "ing_butter_cream",
+            "name_zh": "黄油/奶油",
+            "raw_count": 14,
+            "lift": 1.118
+          },
+          {
+            "id": "ing_cinnamon_spice",
+            "name_zh": "肉桂/豆蔻",
+            "raw_count": 11,
+            "lift": 1.743
+          },
+          {
+            "id": "ing_egg",
+            "name_zh": "鸡蛋",
+            "raw_count": 10,
+            "lift": 0.927
+          }
+        ]
+      }
+    ],
+    "edges": [
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_milk_condensed",
+        "raw_count": 63,
+        "expected_count": 61.87,
+        "lift": 1.018,
+        "pmi": 0.026,
+        "jaccard": 0.438,
+        "fisher_p": 0.41221,
+        "significant_05": false
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_egg",
+        "raw_count": 87,
+        "expected_count": 78.07,
+        "lift": 1.114,
+        "pmi": 0.156,
+        "jaccard": 0.613,
+        "fisher_p": 0.00118,
+        "significant_05": true
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_vanilla",
+        "raw_count": 49,
+        "expected_count": 47.87,
+        "lift": 1.024,
+        "pmi": 0.034,
+        "jaccard": 0.353,
+        "fisher_p": 0.41328,
+        "significant_05": false
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_honey_caramel",
+        "raw_count": 43,
+        "expected_count": 39.04,
+        "lift": 1.102,
+        "pmi": 0.14,
+        "jaccard": 0.323,
+        "fisher_p": 0.09394,
+        "significant_05": false
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_cheese_yogurt",
+        "raw_count": 17,
+        "expected_count": 13.99,
+        "lift": 1.215,
+        "pmi": 0.281,
+        "jaccard": 0.136,
+        "fisher_p": 0.07625,
+        "significant_05": false
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_citrus",
+        "raw_count": 27,
+        "expected_count": 29.46,
+        "lift": 0.916,
+        "pmi": -0.126,
+        "jaccard": 0.199,
+        "fisher_p": 0.88732,
+        "significant_05": false
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_berry",
+        "raw_count": 27,
+        "expected_count": 23.57,
+        "lift": 1.146,
+        "pmi": 0.196,
+        "jaccard": 0.211,
+        "fisher_p": 0.09207,
+        "significant_05": false
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_apple_pear",
+        "raw_count": 14,
+        "expected_count": 12.52,
+        "lift": 1.118,
+        "pmi": 0.161,
+        "jaccard": 0.111,
+        "fisher_p": 0.29455,
+        "significant_05": false
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_coconut",
+        "raw_count": 12,
+        "expected_count": 13.99,
+        "lift": 0.858,
+        "pmi": -0.222,
+        "jaccard": 0.092,
+        "fisher_p": 0.91277,
+        "significant_05": false
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_tropical_fruit",
+        "raw_count": 3,
+        "expected_count": 8.84,
+        "lift": 0.339,
+        "pmi": -1.559,
+        "jaccard": 0.023,
+        "fisher_p": 0.99997,
+        "significant_05": false
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_dried_fruit",
+        "raw_count": 29,
+        "expected_count": 27.25,
+        "lift": 1.064,
+        "pmi": 0.09,
+        "jaccard": 0.221,
+        "fisher_p": 0.30383,
+        "significant_05": false
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_chocolate",
+        "raw_count": 23,
+        "expected_count": 19.15,
+        "lift": 1.201,
+        "pmi": 0.264,
+        "jaccard": 0.183,
+        "fisher_p": 0.04607,
+        "significant_05": true
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_cinnamon_spice",
+        "raw_count": 45,
+        "expected_count": 45.66,
+        "lift": 0.985,
+        "pmi": -0.021,
+        "jaccard": 0.321,
+        "fisher_p": 0.6661,
+        "significant_05": false
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_nuts",
+        "raw_count": 35,
+        "expected_count": 32.41,
+        "lift": 1.08,
+        "pmi": 0.111,
+        "jaccard": 0.265,
+        "fisher_p": 0.20344,
+        "significant_05": false
+      },
+      {
+        "source": "ing_butter_cream",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 14,
+        "expected_count": 12.52,
+        "lift": 1.118,
+        "pmi": 0.161,
+        "jaccard": 0.111,
+        "fisher_p": 0.29455,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_egg",
+        "raw_count": 56,
+        "expected_count": 53.32,
+        "lift": 1.05,
+        "pmi": 0.071,
+        "jaccard": 0.418,
+        "fisher_p": 0.24154,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_vanilla",
+        "raw_count": 34,
+        "expected_count": 32.69,
+        "lift": 1.04,
+        "pmi": 0.056,
+        "jaccard": 0.296,
+        "fisher_p": 0.39919,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_honey_caramel",
+        "raw_count": 22,
+        "expected_count": 26.66,
+        "lift": 0.825,
+        "pmi": -0.277,
+        "jaccard": 0.191,
+        "fisher_p": 0.95708,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_cheese_yogurt",
+        "raw_count": 6,
+        "expected_count": 9.56,
+        "lift": 0.628,
+        "pmi": -0.672,
+        "jaccard": 0.062,
+        "fisher_p": 0.97708,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_citrus",
+        "raw_count": 15,
+        "expected_count": 20.12,
+        "lift": 0.746,
+        "pmi": -0.424,
+        "jaccard": 0.138,
+        "fisher_p": 0.97959,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_berry",
+        "raw_count": 14,
+        "expected_count": 16.1,
+        "lift": 0.87,
+        "pmi": -0.201,
+        "jaccard": 0.137,
+        "fisher_p": 0.84631,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_apple_pear",
+        "raw_count": 3,
+        "expected_count": 8.55,
+        "lift": 0.351,
+        "pmi": -1.511,
+        "jaccard": 0.031,
+        "fisher_p": 0.99937,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_coconut",
+        "raw_count": 13,
+        "expected_count": 9.56,
+        "lift": 1.36,
+        "pmi": 0.444,
+        "jaccard": 0.144,
+        "fisher_p": 0.07495,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_tropical_fruit",
+        "raw_count": 4,
+        "expected_count": 6.04,
+        "lift": 0.663,
+        "pmi": -0.594,
+        "jaccard": 0.043,
+        "fisher_p": 0.93706,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_dried_fruit",
+        "raw_count": 20,
+        "expected_count": 18.61,
+        "lift": 1.075,
+        "pmi": 0.104,
+        "jaccard": 0.198,
+        "fisher_p": 0.37041,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_chocolate",
+        "raw_count": 16,
+        "expected_count": 13.08,
+        "lift": 1.223,
+        "pmi": 0.291,
+        "jaccard": 0.17,
+        "fisher_p": 0.15057,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_cinnamon_spice",
+        "raw_count": 33,
+        "expected_count": 31.19,
+        "lift": 1.058,
+        "pmi": 0.082,
+        "jaccard": 0.292,
+        "fisher_p": 0.33697,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_nuts",
+        "raw_count": 14,
+        "expected_count": 22.13,
+        "lift": 0.633,
+        "pmi": -0.661,
+        "jaccard": 0.123,
+        "fisher_p": 0.99889,
+        "significant_05": false
+      },
+      {
+        "source": "ing_milk_condensed",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 6,
+        "expected_count": 8.55,
+        "lift": 0.702,
+        "pmi": -0.511,
+        "jaccard": 0.063,
+        "fisher_p": 0.94175,
+        "significant_05": false
+      },
+      {
+        "source": "ing_egg",
+        "target": "ing_vanilla",
+        "raw_count": 40,
+        "expected_count": 41.26,
+        "lift": 0.97,
+        "pmi": -0.045,
+        "jaccard": 0.305,
+        "fisher_p": 0.71944,
+        "significant_05": false
+      },
+      {
+        "source": "ing_egg",
+        "target": "ing_honey_caramel",
+        "raw_count": 35,
+        "expected_count": 33.64,
+        "lift": 1.04,
+        "pmi": 0.057,
+        "jaccard": 0.282,
+        "fisher_p": 0.38546,
+        "significant_05": false
+      },
+      {
+        "source": "ing_egg",
+        "target": "ing_cheese_yogurt",
+        "raw_count": 12,
+        "expected_count": 12.06,
+        "lift": 0.995,
+        "pmi": -0.007,
+        "jaccard": 0.106,
+        "fisher_p": 0.61748,
+        "significant_05": false
+      },
+      {
+        "source": "ing_egg",
+        "target": "ing_citrus",
+        "raw_count": 25,
+        "expected_count": 25.39,
+        "lift": 0.985,
+        "pmi": -0.022,
+        "jaccard": 0.207,
+        "fisher_p": 0.63395,
+        "significant_05": false
+      },
+      {
+        "source": "ing_egg",
+        "target": "ing_berry",
+        "raw_count": 21,
+        "expected_count": 20.31,
+        "lift": 1.034,
+        "pmi": 0.048,
+        "jaccard": 0.179,
+        "fisher_p": 0.47392,
+        "significant_05": false
+      },
+      {
+        "source": "ing_egg",
+        "target": "ing_apple_pear",
+        "raw_count": 9,
+        "expected_count": 10.79,
+        "lift": 0.834,
+        "pmi": -0.262,
+        "jaccard": 0.079,
+        "fisher_p": 0.88708,
+        "significant_05": false
+      },
+      {
+        "source": "ing_egg",
+        "target": "ing_coconut",
+        "raw_count": 9,
+        "expected_count": 12.06,
+        "lift": 0.746,
+        "pmi": -0.422,
+        "jaccard": 0.078,
+        "fisher_p": 0.96227,
+        "significant_05": false
+      },
+      {
+        "source": "ing_egg",
+        "target": "ing_tropical_fruit",
+        "raw_count": 4,
+        "expected_count": 7.62,
+        "lift": 0.525,
+        "pmi": -0.929,
+        "jaccard": 0.035,
+        "fisher_p": 0.99406,
+        "significant_05": false
+      },
+      {
+        "source": "ing_egg",
+        "target": "ing_dried_fruit",
+        "raw_count": 24,
+        "expected_count": 23.49,
+        "lift": 1.022,
+        "pmi": 0.031,
+        "jaccard": 0.202,
+        "fisher_p": 0.50161,
+        "significant_05": false
+      },
+      {
+        "source": "ing_egg",
+        "target": "ing_chocolate",
+        "raw_count": 17,
+        "expected_count": 16.5,
+        "lift": 1.03,
+        "pmi": 0.043,
+        "jaccard": 0.148,
+        "fisher_p": 0.50611,
+        "significant_05": false
+      },
+      {
+        "source": "ing_egg",
+        "target": "ing_cinnamon_spice",
+        "raw_count": 38,
+        "expected_count": 39.35,
+        "lift": 0.966,
+        "pmi": -0.05,
+        "jaccard": 0.292,
+        "fisher_p": 0.7319,
+        "significant_05": false
+      },
+      {
+        "source": "ing_egg",
+        "target": "ing_nuts",
+        "raw_count": 32,
+        "expected_count": 27.93,
+        "lift": 1.146,
+        "pmi": 0.196,
+        "jaccard": 0.271,
+        "fisher_p": 0.09512,
+        "significant_05": false
+      },
+      {
+        "source": "ing_egg",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 10,
+        "expected_count": 10.79,
+        "lift": 0.927,
+        "pmi": -0.11,
+        "jaccard": 0.088,
+        "fisher_p": 0.75639,
+        "significant_05": false
+      },
+      {
+        "source": "ing_vanilla",
+        "target": "ing_honey_caramel",
+        "raw_count": 25,
+        "expected_count": 20.63,
+        "lift": 1.212,
+        "pmi": 0.277,
+        "jaccard": 0.269,
+        "fisher_p": 0.09383,
+        "significant_05": false
+      },
+      {
+        "source": "ing_vanilla",
+        "target": "ing_cheese_yogurt",
+        "raw_count": 8,
+        "expected_count": 7.4,
+        "lift": 1.082,
+        "pmi": 0.113,
+        "jaccard": 0.105,
+        "fisher_p": 0.47339,
+        "significant_05": false
+      },
+      {
+        "source": "ing_vanilla",
+        "target": "ing_citrus",
+        "raw_count": 12,
+        "expected_count": 15.57,
+        "lift": 0.771,
+        "pmi": -0.376,
+        "jaccard": 0.129,
+        "fisher_p": 0.93643,
+        "significant_05": false
+      },
+      {
+        "source": "ing_vanilla",
+        "target": "ing_berry",
+        "raw_count": 10,
+        "expected_count": 12.46,
+        "lift": 0.803,
+        "pmi": -0.317,
+        "jaccard": 0.115,
+        "fisher_p": 0.88426,
+        "significant_05": false
+      },
+      {
+        "source": "ing_vanilla",
+        "target": "ing_apple_pear",
+        "raw_count": 4,
+        "expected_count": 6.62,
+        "lift": 0.605,
+        "pmi": -0.726,
+        "jaccard": 0.051,
+        "fisher_p": 0.9533,
+        "significant_05": false
+      },
+      {
+        "source": "ing_vanilla",
+        "target": "ing_coconut",
+        "raw_count": 8,
+        "expected_count": 7.4,
+        "lift": 1.082,
+        "pmi": 0.113,
+        "jaccard": 0.105,
+        "fisher_p": 0.47339,
+        "significant_05": false
+      },
+      {
+        "source": "ing_vanilla",
+        "target": "ing_tropical_fruit",
+        "raw_count": 6,
+        "expected_count": 4.67,
+        "lift": 1.285,
+        "pmi": 0.361,
+        "jaccard": 0.085,
+        "fisher_p": 0.30081,
+        "significant_05": false
+      },
+      {
+        "source": "ing_vanilla",
+        "target": "ing_dried_fruit",
+        "raw_count": 15,
+        "expected_count": 14.4,
+        "lift": 1.042,
+        "pmi": 0.059,
+        "jaccard": 0.172,
+        "fisher_p": 0.48179,
+        "significant_05": false
+      },
+      {
+        "source": "ing_vanilla",
+        "target": "ing_chocolate",
+        "raw_count": 10,
+        "expected_count": 10.12,
+        "lift": 0.988,
+        "pmi": -0.017,
+        "jaccard": 0.123,
+        "fisher_p": 0.60259,
+        "significant_05": false
+      },
+      {
+        "source": "ing_vanilla",
+        "target": "ing_cinnamon_spice",
+        "raw_count": 21,
+        "expected_count": 24.13,
+        "lift": 0.87,
+        "pmi": -0.201,
+        "jaccard": 0.198,
+        "fisher_p": 0.88389,
+        "significant_05": false
+      },
+      {
+        "source": "ing_vanilla",
+        "target": "ing_nuts",
+        "raw_count": 16,
+        "expected_count": 17.13,
+        "lift": 0.934,
+        "pmi": -0.098,
+        "jaccard": 0.172,
+        "fisher_p": 0.71938,
+        "significant_05": false
+      },
+      {
+        "source": "ing_vanilla",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 7,
+        "expected_count": 6.62,
+        "lift": 1.058,
+        "pmi": 0.081,
+        "jaccard": 0.093,
+        "fisher_p": 0.51802,
+        "significant_05": false
+      },
+      {
+        "source": "ing_honey_caramel",
+        "target": "ing_cheese_yogurt",
+        "raw_count": 6,
+        "expected_count": 6.03,
+        "lift": 0.995,
+        "pmi": -0.007,
+        "jaccard": 0.091,
+        "fisher_p": 0.59977,
+        "significant_05": false
+      },
+      {
+        "source": "ing_honey_caramel",
+        "target": "ing_citrus",
+        "raw_count": 13,
+        "expected_count": 12.69,
+        "lift": 1.024,
+        "pmi": 0.034,
+        "jaccard": 0.163,
+        "fisher_p": 0.52519,
+        "significant_05": false
+      },
+      {
+        "source": "ing_honey_caramel",
+        "target": "ing_berry",
+        "raw_count": 9,
+        "expected_count": 10.16,
+        "lift": 0.886,
+        "pmi": -0.174,
+        "jaccard": 0.118,
+        "fisher_p": 0.75495,
+        "significant_05": false
+      },
+      {
+        "source": "ing_honey_caramel",
+        "target": "ing_apple_pear",
+        "raw_count": 6,
+        "expected_count": 5.4,
+        "lift": 1.112,
+        "pmi": 0.153,
+        "jaccard": 0.094,
+        "fisher_p": 0.46625,
+        "significant_05": false
+      },
+      {
+        "source": "ing_honey_caramel",
+        "target": "ing_coconut",
+        "raw_count": 6,
+        "expected_count": 6.03,
+        "lift": 0.995,
+        "pmi": -0.007,
+        "jaccard": 0.091,
+        "fisher_p": 0.59977,
+        "significant_05": false
+      },
+      {
+        "source": "ing_honey_caramel",
+        "target": "ing_tropical_fruit",
+        "raw_count": 3,
+        "expected_count": 3.81,
+        "lift": 0.788,
+        "pmi": -0.344,
+        "jaccard": 0.048,
+        "fisher_p": 0.79646,
+        "significant_05": false
+      },
+      {
+        "source": "ing_honey_caramel",
+        "target": "ing_dried_fruit",
+        "raw_count": 23,
+        "expected_count": 11.74,
+        "lift": 1.959,
+        "pmi": 0.97,
+        "jaccard": 0.343,
+        "fisher_p": 1e-05,
+        "significant_05": true
+      },
+      {
+        "source": "ing_honey_caramel",
+        "target": "ing_chocolate",
+        "raw_count": 8,
+        "expected_count": 8.25,
+        "lift": 0.97,
+        "pmi": -0.045,
+        "jaccard": 0.113,
+        "fisher_p": 0.62787,
+        "significant_05": false
+      },
+      {
+        "source": "ing_honey_caramel",
+        "target": "ing_cinnamon_spice",
+        "raw_count": 26,
+        "expected_count": 19.68,
+        "lift": 1.321,
+        "pmi": 0.402,
+        "jaccard": 0.292,
+        "fisher_p": 0.02312,
+        "significant_05": true
+      },
+      {
+        "source": "ing_honey_caramel",
+        "target": "ing_nuts",
+        "raw_count": 13,
+        "expected_count": 13.96,
+        "lift": 0.931,
+        "pmi": -0.103,
+        "jaccard": 0.155,
+        "fisher_p": 0.70685,
+        "significant_05": false
+      },
+      {
+        "source": "ing_honey_caramel",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 7,
+        "expected_count": 5.4,
+        "lift": 1.297,
+        "pmi": 0.376,
+        "jaccard": 0.111,
+        "fisher_p": 0.2666,
+        "significant_05": false
+      },
+      {
+        "source": "ing_cheese_yogurt",
+        "target": "ing_citrus",
+        "raw_count": 9,
+        "expected_count": 4.55,
+        "lift": 1.978,
+        "pmi": 0.984,
+        "jaccard": 0.18,
+        "fisher_p": 0.01569,
+        "significant_05": true
+      },
+      {
+        "source": "ing_cheese_yogurt",
+        "target": "ing_berry",
+        "raw_count": 5,
+        "expected_count": 3.64,
+        "lift": 1.373,
+        "pmi": 0.458,
+        "jaccard": 0.109,
+        "fisher_p": 0.28548,
+        "significant_05": false
+      },
+      {
+        "source": "ing_cheese_yogurt",
+        "target": "ing_apple_pear",
+        "raw_count": 1,
+        "expected_count": 1.93,
+        "lift": 0.517,
+        "pmi": -0.952,
+        "jaccard": 0.029,
+        "fisher_p": 0.88534,
+        "significant_05": false
+      },
+      {
+        "source": "ing_cheese_yogurt",
+        "target": "ing_dried_fruit",
+        "raw_count": 2,
+        "expected_count": 4.21,
+        "lift": 0.475,
+        "pmi": -1.074,
+        "jaccard": 0.037,
+        "fisher_p": 0.95462,
+        "significant_05": false
+      },
+      {
+        "source": "ing_cheese_yogurt",
+        "target": "ing_chocolate",
+        "raw_count": 2,
+        "expected_count": 2.96,
+        "lift": 0.676,
+        "pmi": -0.565,
+        "jaccard": 0.047,
+        "fisher_p": 0.83607,
+        "significant_05": false
+      },
+      {
+        "source": "ing_cheese_yogurt",
+        "target": "ing_cinnamon_spice",
+        "raw_count": 4,
+        "expected_count": 7.05,
+        "lift": 0.567,
+        "pmi": -0.818,
+        "jaccard": 0.052,
+        "fisher_p": 0.968,
+        "significant_05": false
+      },
+      {
+        "source": "ing_cheese_yogurt",
+        "target": "ing_nuts",
+        "raw_count": 9,
+        "expected_count": 5.01,
+        "lift": 1.798,
+        "pmi": 0.846,
+        "jaccard": 0.167,
+        "fisher_p": 0.03074,
+        "significant_05": true
+      },
+      {
+        "source": "ing_cheese_yogurt",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 2,
+        "expected_count": 1.93,
+        "lift": 1.034,
+        "pmi": 0.048,
+        "jaccard": 0.059,
+        "fisher_p": 0.60477,
+        "significant_05": false
+      },
+      {
+        "source": "ing_citrus",
+        "target": "ing_berry",
+        "raw_count": 11,
+        "expected_count": 7.66,
+        "lift": 1.435,
+        "pmi": 0.521,
+        "jaccard": 0.18,
+        "fisher_p": 0.09801,
+        "significant_05": false
+      },
+      {
+        "source": "ing_citrus",
+        "target": "ing_apple_pear",
+        "raw_count": 6,
+        "expected_count": 4.07,
+        "lift": 1.474,
+        "pmi": 0.559,
+        "jaccard": 0.118,
+        "fisher_p": 0.19266,
+        "significant_05": false
+      },
+      {
+        "source": "ing_citrus",
+        "target": "ing_coconut",
+        "raw_count": 3,
+        "expected_count": 4.55,
+        "lift": 0.659,
+        "pmi": -0.601,
+        "jaccard": 0.054,
+        "fisher_p": 0.88315,
+        "significant_05": false
+      },
+      {
+        "source": "ing_citrus",
+        "target": "ing_tropical_fruit",
+        "raw_count": 1,
+        "expected_count": 2.87,
+        "lift": 0.348,
+        "pmi": -1.523,
+        "jaccard": 0.02,
+        "fisher_p": 0.9672,
+        "significant_05": false
+      },
+      {
+        "source": "ing_citrus",
+        "target": "ing_dried_fruit",
+        "raw_count": 8,
+        "expected_count": 8.86,
+        "lift": 0.903,
+        "pmi": -0.148,
+        "jaccard": 0.116,
+        "fisher_p": 0.71892,
+        "significant_05": false
+      },
+      {
+        "source": "ing_citrus",
+        "target": "ing_chocolate",
+        "raw_count": 3,
+        "expected_count": 6.23,
+        "lift": 0.482,
+        "pmi": -1.054,
+        "jaccard": 0.048,
+        "fisher_p": 0.97601,
+        "significant_05": false
+      },
+      {
+        "source": "ing_citrus",
+        "target": "ing_cinnamon_spice",
+        "raw_count": 16,
+        "expected_count": 14.85,
+        "lift": 1.077,
+        "pmi": 0.108,
+        "jaccard": 0.186,
+        "fisher_p": 0.40072,
+        "significant_05": false
+      },
+      {
+        "source": "ing_citrus",
+        "target": "ing_nuts",
+        "raw_count": 15,
+        "expected_count": 10.54,
+        "lift": 1.423,
+        "pmi": 0.509,
+        "jaccard": 0.217,
+        "fisher_p": 0.05384,
+        "significant_05": false
+      },
+      {
+        "source": "ing_citrus",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 6,
+        "expected_count": 4.07,
+        "lift": 1.474,
+        "pmi": 0.559,
+        "jaccard": 0.118,
+        "fisher_p": 0.19266,
+        "significant_05": false
+      },
+      {
+        "source": "ing_berry",
+        "target": "ing_apple_pear",
+        "raw_count": 4,
+        "expected_count": 3.26,
+        "lift": 1.228,
+        "pmi": 0.296,
+        "jaccard": 0.089,
+        "fisher_p": 0.41664,
+        "significant_05": false
+      },
+      {
+        "source": "ing_berry",
+        "target": "ing_coconut",
+        "raw_count": 1,
+        "expected_count": 3.64,
+        "lift": 0.275,
+        "pmi": -1.864,
+        "jaccard": 0.02,
+        "fisher_p": 0.98652,
+        "significant_05": false
+      },
+      {
+        "source": "ing_berry",
+        "target": "ing_tropical_fruit",
+        "raw_count": 1,
+        "expected_count": 2.3,
+        "lift": 0.435,
+        "pmi": -1.201,
+        "jaccard": 0.023,
+        "fisher_p": 0.92945,
+        "significant_05": false
+      },
+      {
+        "source": "ing_berry",
+        "target": "ing_dried_fruit",
+        "raw_count": 11,
+        "expected_count": 7.09,
+        "lift": 1.552,
+        "pmi": 0.634,
+        "jaccard": 0.19,
+        "fisher_p": 0.05686,
+        "significant_05": false
+      },
+      {
+        "source": "ing_berry",
+        "target": "ing_chocolate",
+        "raw_count": 4,
+        "expected_count": 4.98,
+        "lift": 0.803,
+        "pmi": -0.317,
+        "jaccard": 0.074,
+        "fisher_p": 0.78465,
+        "significant_05": false
+      },
+      {
+        "source": "ing_berry",
+        "target": "ing_cinnamon_spice",
+        "raw_count": 12,
+        "expected_count": 11.88,
+        "lift": 1.01,
+        "pmi": 0.014,
+        "jaccard": 0.146,
+        "fisher_p": 0.55714,
+        "significant_05": false
+      },
+      {
+        "source": "ing_berry",
+        "target": "ing_nuts",
+        "raw_count": 10,
+        "expected_count": 8.43,
+        "lift": 1.186,
+        "pmi": 0.246,
+        "jaccard": 0.152,
+        "fisher_p": 0.31091,
+        "significant_05": false
+      },
+      {
+        "source": "ing_berry",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 4,
+        "expected_count": 3.26,
+        "lift": 1.228,
+        "pmi": 0.296,
+        "jaccard": 0.089,
+        "fisher_p": 0.41664,
+        "significant_05": false
+      },
+      {
+        "source": "ing_apple_pear",
+        "target": "ing_dried_fruit",
+        "raw_count": 7,
+        "expected_count": 3.77,
+        "lift": 1.859,
+        "pmi": 0.894,
+        "jaccard": 0.149,
+        "fisher_p": 0.05186,
+        "significant_05": false
+      },
+      {
+        "source": "ing_apple_pear",
+        "target": "ing_cinnamon_spice",
+        "raw_count": 9,
+        "expected_count": 6.31,
+        "lift": 1.426,
+        "pmi": 0.512,
+        "jaccard": 0.129,
+        "fisher_p": 0.12401,
+        "significant_05": false
+      },
+      {
+        "source": "ing_apple_pear",
+        "target": "ing_nuts",
+        "raw_count": 6,
+        "expected_count": 4.48,
+        "lift": 1.34,
+        "pmi": 0.422,
+        "jaccard": 0.109,
+        "fisher_p": 0.269,
+        "significant_05": false
+      },
+      {
+        "source": "ing_apple_pear",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 5,
+        "expected_count": 1.73,
+        "lift": 2.889,
+        "pmi": 1.531,
+        "jaccard": 0.172,
+        "fisher_p": 0.01725,
+        "significant_05": true
+      },
+      {
+        "source": "ing_coconut",
+        "target": "ing_tropical_fruit",
+        "raw_count": 2,
+        "expected_count": 1.37,
+        "lift": 1.465,
+        "pmi": 0.551,
+        "jaccard": 0.069,
+        "fisher_p": 0.40715,
+        "significant_05": false
+      },
+      {
+        "source": "ing_coconut",
+        "target": "ing_dried_fruit",
+        "raw_count": 5,
+        "expected_count": 4.21,
+        "lift": 1.188,
+        "pmi": 0.248,
+        "jaccard": 0.098,
+        "fisher_p": 0.41619,
+        "significant_05": false
+      },
+      {
+        "source": "ing_coconut",
+        "target": "ing_chocolate",
+        "raw_count": 4,
+        "expected_count": 2.96,
+        "lift": 1.352,
+        "pmi": 0.435,
+        "jaccard": 0.098,
+        "fisher_p": 0.33882,
+        "significant_05": false
+      },
+      {
+        "source": "ing_coconut",
+        "target": "ing_cinnamon_spice",
+        "raw_count": 6,
+        "expected_count": 7.05,
+        "lift": 0.851,
+        "pmi": -0.233,
+        "jaccard": 0.08,
+        "fisher_p": 0.781,
+        "significant_05": false
+      },
+      {
+        "source": "ing_coconut",
+        "target": "ing_nuts",
+        "raw_count": 2,
+        "expected_count": 5.01,
+        "lift": 0.4,
+        "pmi": -1.324,
+        "jaccard": 0.033,
+        "fisher_p": 0.98203,
+        "significant_05": false
+      },
+      {
+        "source": "ing_tropical_fruit",
+        "target": "ing_dried_fruit",
+        "raw_count": 1,
+        "expected_count": 2.66,
+        "lift": 0.376,
+        "pmi": -1.411,
+        "jaccard": 0.021,
+        "fisher_p": 0.95603,
+        "significant_05": false
+      },
+      {
+        "source": "ing_tropical_fruit",
+        "target": "ing_chocolate",
+        "raw_count": 1,
+        "expected_count": 1.87,
+        "lift": 0.535,
+        "pmi": -0.902,
+        "jaccard": 0.027,
+        "fisher_p": 0.87847,
+        "significant_05": false
+      },
+      {
+        "source": "ing_tropical_fruit",
+        "target": "ing_cinnamon_spice",
+        "raw_count": 4,
+        "expected_count": 4.46,
+        "lift": 0.898,
+        "pmi": -0.155,
+        "jaccard": 0.057,
+        "fisher_p": 0.71683,
+        "significant_05": false
+      },
+      {
+        "source": "ing_tropical_fruit",
+        "target": "ing_nuts",
+        "raw_count": 2,
+        "expected_count": 3.16,
+        "lift": 0.633,
+        "pmi": -0.661,
+        "jaccard": 0.037,
+        "fisher_p": 0.8746,
+        "significant_05": false
+      },
+      {
+        "source": "ing_tropical_fruit",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 1,
+        "expected_count": 1.22,
+        "lift": 0.819,
+        "pmi": -0.289,
+        "jaccard": 0.036,
+        "fisher_p": 0.73694,
+        "significant_05": false
+      },
+      {
+        "source": "ing_dried_fruit",
+        "target": "ing_chocolate",
+        "raw_count": 3,
+        "expected_count": 5.76,
+        "lift": 0.521,
+        "pmi": -0.941,
+        "jaccard": 0.05,
+        "fisher_p": 0.96111,
+        "significant_05": false
+      },
+      {
+        "source": "ing_dried_fruit",
+        "target": "ing_cinnamon_spice",
+        "raw_count": 19,
+        "expected_count": 13.74,
+        "lift": 1.383,
+        "pmi": 0.468,
+        "jaccard": 0.237,
+        "fisher_p": 0.03421,
+        "significant_05": true
+      },
+      {
+        "source": "ing_dried_fruit",
+        "target": "ing_nuts",
+        "raw_count": 10,
+        "expected_count": 9.75,
+        "lift": 1.026,
+        "pmi": 0.037,
+        "jaccard": 0.141,
+        "fisher_p": 0.53432,
+        "significant_05": false
+      },
+      {
+        "source": "ing_dried_fruit",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 5,
+        "expected_count": 3.77,
+        "lift": 1.328,
+        "pmi": 0.409,
+        "jaccard": 0.102,
+        "fisher_p": 0.31296,
+        "significant_05": false
+      },
+      {
+        "source": "ing_chocolate",
+        "target": "ing_cinnamon_spice",
+        "raw_count": 5,
+        "expected_count": 9.65,
+        "lift": 0.518,
+        "pmi": -0.949,
+        "jaccard": 0.06,
+        "fisher_p": 0.99106,
+        "significant_05": false
+      },
+      {
+        "source": "ing_chocolate",
+        "target": "ing_nuts",
+        "raw_count": 8,
+        "expected_count": 6.85,
+        "lift": 1.168,
+        "pmi": 0.224,
+        "jaccard": 0.129,
+        "fisher_p": 0.36766,
+        "significant_05": false
+      },
+      {
+        "source": "ing_chocolate",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 1,
+        "expected_count": 2.65,
+        "lift": 0.378,
+        "pmi": -1.404,
+        "jaccard": 0.024,
+        "fisher_p": 0.95211,
+        "significant_05": false
+      },
+      {
+        "source": "ing_cinnamon_spice",
+        "target": "ing_nuts",
+        "raw_count": 11,
+        "expected_count": 16.34,
+        "lift": 0.673,
+        "pmi": -0.57,
+        "jaccard": 0.116,
+        "fisher_p": 0.98459,
+        "significant_05": false
+      },
+      {
+        "source": "ing_cinnamon_spice",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 11,
+        "expected_count": 6.31,
+        "lift": 1.743,
+        "pmi": 0.801,
+        "jaccard": 0.162,
+        "fisher_p": 0.01449,
+        "significant_05": true
+      },
+      {
+        "source": "ing_nuts",
+        "target": "ing_coffee_liqueur",
+        "raw_count": 5,
+        "expected_count": 4.48,
+        "lift": 1.116,
+        "pmi": 0.159,
+        "jaccard": 0.089,
+        "fisher_p": 0.48012,
+        "significant_05": false
+      }
+    ]
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "raw_count": 168,
+  "cleaned_count": 167,
+  "excluded_count": 1,
+  "excluded_records": [
+    {
+      "id": "53454",
+      "name": "Breadfruit in Butter Sauce Recipe",
+      "reason": "Upstream mis-categorization: savory recipe containing onion, garlic, tinned tomatoes, parsley, red pepper paste and zero sweetener."
+    }
+  ],
+  "missing_raw_area_repaired": 43,
+  "unique_countries": 44,
+  "polygon_matched_recipes": 160,
+  "micro_island_fallback_recipes": 7,
+  "micro_island_records": [
+    {
+      "id": "53568",
+      "name": "Apple pie pops",
+      "country_en": "Dominica",
+      "iso": "212"
+    },
+    {
+      "id": "53441",
+      "name": "Banana den Forno",
+      "country_en": "Aruba",
+      "iso": "533"
+    },
+    {
+      "id": "53508",
+      "name": "Cassava Cake",
+      "country_en": "Cayman Islands",
+      "iso": "136"
+    },
+    {
+      "id": "53569",
+      "name": "Creamy mango smoothie",
+      "country_en": "Dominica",
+      "iso": "212"
+    },
+    {
+      "id": "53571",
+      "name": "Dominica’s coconut rough cake",
+      "country_en": "Dominica",
+      "iso": "212"
+    },
+    {
+      "id": "53572",
+      "name": "Fried cocoy banana",
+      "country_en": "Dominica",
+      "iso": "212"
+    },
+    {
+      "id": "53570",
+      "name": "Layered mango custard",
+      "country_en": "Dominica",
+      "iso": "212"
+    }
+  ],
+  "iso_geo_coordinate_coverage_rate": 1.0,
+  "flavor_covered_recipes": 165,
+  "flavor_coverage_rate": 0.988,
+  "zero_flavor_records": [
+    {
+      "id": "53149",
+      "name": "Ensaimada",
+      "ingredients": [
+        "Yeast",
+        "Caster Sugar",
+        "Egg",
+        "Strong white bread flour",
+        "Vegetable Oil",
+        "Lard"
+      ]
+    },
+    {
+      "id": "53474",
+      "name": "Magwinya: Doughnut Bites from Botswana",
+      "ingredients": [
+        "All purpose flour",
+        "Warm Water",
+        "Sugar",
+        "Yeast",
+        "Salt",
+        "Vegetable Oil",
+        "Ground Sugar",
+        "Vegetable Oil"
+      ]
+    }
+  ],
+  "dorm_friendly_count": 39,
+  "dorm_status_breakdown": {
+    "needs_oven": 112,
+    "dorm_easy": 16,
+    "dorm_pot": 23,
+    "needs_fry": 16
+  },
+  "festive_count": 29,
+  "continent_breakdown": {
+    "South America": 15,
+    "Oceania": 4,
+    "Asia": 15,
+    "Europe": 85,
+    "North America": 43,
+    "Africa": 5
+  },
+  "top_5_countries": [
+    [
+      "United Kingdom",
+      28
+    ],
+    [
+      "United States",
+      14
+    ],
+    [
+      "Netherlands",
+      11
+    ],
+    [
+      "Canada",
+      11
+    ],
+    [
+      "Norway",
+      9
+    ]
+  ],
+  "flavor_counts": {
+    "citrus": 42,
+    "tropical_coconut": 28,
+    "dairy_cream": 144,
+    "caramel_honey": 58,
+    "nut_seed": 45,
+    "berry": 32,
+    "orchard_dried": 51,
+    "warm_spice": 67,
+    "vanilla": 65,
+    "cheese": 16,
+    "chocolate_cocoa": 26,
+    "coffee_liqueur": 17
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "validation_1_hygiene": {
+    "raw_count": 168,
+    "cleaned_count": 167,
+    "excluded_count": 1,
+    "excluded_records": [
+      {
+        "id": "53454",
+        "name": "Breadfruit in Butter Sauce Recipe",
+        "reason": "Upstream mis-categorization: savory recipe containing onion, garlic, tinned tomatoes, parsley, red pepper paste and zero sweetener."
+      }
+    ],
+    "missing_area_repaired": 43,
+    "unique_countries": 44,
+    "polygon_matched": 160,
+    "micro_island_fallback": 7,
+    "geo_coverage_rate": 1.0,
+    "flavor_coverage_rate": 0.988,
+    "europe_na_count": 128,
+    "europe_na_share": 0.7665,
+    "other_continents_count": 39,
+    "top_5_countries": [
+      [
+        "United Kingdom",
+        28
+      ],
+      [
+        "United States",
+        14
+      ],
+      [
+        "Netherlands",
+        11
+      ],
+      [
+        "Canada",
+        11
+      ],
+      [
+        "Norway",
+        9
+      ]
+    ]
+  },
+  "validation_2_network_lift": {
+    "total_edges": 65,
+    "significant_edges_05": 5,
+    "raw_top5": [
+      {
+        "pair_ids": [
+          "dairy_cream",
+          "warm_spice"
+        ],
+        "pair_zh": "醇厚奶香 × 肉桂暖香",
+        "raw_count": 57,
+        "expected_count": 57.77,
+        "lift": 0.987,
+        "pmi": -0.019,
+        "fisher_p": 0.72214,
+        "significant_05": false
+      },
+      {
+        "pair_ids": [
+          "dairy_cream",
+          "vanilla"
+        ],
+        "pair_zh": "醇厚奶香 × 香草清甜",
+        "raw_count": 56,
+        "expected_count": 56.05,
+        "lift": 0.999,
+        "pmi": -0.001,
+        "fisher_p": 0.60388,
+        "significant_05": false
+      },
+      {
+        "pair_ids": [
+          "dairy_cream",
+          "caramel_honey"
+        ],
+        "pair_zh": "醇厚奶香 × 焦糖蜜香",
+        "raw_count": 51,
+        "expected_count": 50.01,
+        "lift": 1.02,
+        "pmi": 0.028,
+        "fisher_p": 0.41585,
+        "significant_05": false
+      },
+      {
+        "pair_ids": [
+          "orchard_dried",
+          "dairy_cream"
+        ],
+        "pair_zh": "果园干果 × 醇厚奶香",
+        "raw_count": 46,
+        "expected_count": 43.98,
+        "lift": 1.046,
+        "pmi": 0.065,
+        "fisher_p": 0.23241,
+        "significant_05": false
+      },
+      {
+        "pair_ids": [
+          "dairy_cream",
+          "nut_seed"
+        ],
+        "pair_zh": "醇厚奶香 × 烘焙坚果",
+        "raw_count": 39,
+        "expected_count": 38.8,
+        "lift": 1.005,
+        "pmi": 0.007,
+        "fisher_p": 0.57168,
+        "significant_05": false
+      }
+    ],
+    "lift_top8": [
+      {
+        "pair_ids": [
+          "citrus",
+          "cheese"
+        ],
+        "pair_zh": "柑橘果酸 × 丝滑芝士",
+        "raw_count": 8,
+        "expected_count": 4.02,
+        "lift": 1.988,
+        "pmi": 0.991,
+        "fisher_p": 0.0219,
+        "significant_05": true
+      },
+      {
+        "pair_ids": [
+          "cheese",
+          "nut_seed"
+        ],
+        "pair_zh": "丝滑芝士 × 烘焙坚果",
+        "raw_count": 8,
+        "expected_count": 4.31,
+        "lift": 1.856,
+        "pmi": 0.892,
+        "fisher_p": 0.03388,
+        "significant_05": true
+      },
+      {
+        "pair_ids": [
+          "orchard_dried",
+          "coffee_liqueur"
+        ],
+        "pair_zh": "果园干果 × 咖啡微醺",
+        "raw_count": 9,
+        "expected_count": 5.19,
+        "lift": 1.734,
+        "pmi": 0.794,
+        "fisher_p": 0.03648,
+        "significant_05": true
+      },
+      {
+        "pair_ids": [
+          "citrus",
+          "coffee_liqueur"
+        ],
+        "pair_zh": "柑橘果酸 × 咖啡微醺",
+        "raw_count": 7,
+        "expected_count": 4.28,
+        "lift": 1.637,
+        "pmi": 0.711,
+        "fisher_p": 0.09805,
+        "significant_05": false
+      },
+      {
+        "pair_ids": [
+          "warm_spice",
+          "coffee_liqueur"
+        ],
+        "pair_zh": "肉桂暖香 × 咖啡微醺",
+        "raw_count": 11,
+        "expected_count": 6.82,
+        "lift": 1.613,
+        "pmi": 0.69,
+        "fisher_p": 0.02839,
+        "significant_05": true
+      },
+      {
+        "pair_ids": [
+          "orchard_dried",
+          "caramel_honey"
+        ],
+        "pair_zh": "果园干果 × 焦糖蜜香",
+        "raw_count": 28,
+        "expected_count": 17.71,
+        "lift": 1.581,
+        "pmi": 0.661,
+        "fisher_p": 0.00032,
+        "significant_05": true
+      },
+      {
+        "pair_ids": [
+          "citrus",
+          "berry"
+        ],
+        "pair_zh": "柑橘果酸 × 浆果酸甜",
+        "raw_count": 12,
+        "expected_count": 8.05,
+        "lift": 1.491,
+        "pmi": 0.576,
+        "fisher_p": 0.06192,
+        "significant_05": false
+      },
+      {
+        "pair_ids": [
+          "caramel_honey",
+          "coffee_liqueur"
+        ],
+        "pair_zh": "焦糖蜜香 × 咖啡微醺",
+        "raw_count": 8,
+        "expected_count": 5.9,
+        "lift": 1.355,
+        "pmi": 0.438,
+        "fisher_p": 0.19405,
+        "significant_05": false
+      }
+    ],
+    "dairy_vanilla_in_raw_top5": 5,
+    "dairy_vanilla_in_lift_top8": 0
+  },
+  "validation_3_planet_mds": {
+    "mds_spearman_rho": 0.646,
+    "mds_p_value": 0.0,
+    "random_force_mean_rho": 0.5666,
+    "random_force_min_rho": 0.4763,
+    "random_force_max_rho": 0.6108,
+    "random_force_mean_drift": 0.497,
+    "mds_drift": 0.0,
+    "family_silhouette_jaccard": 0.0557,
+    "dominant_family_counts": {
+      "fruit": 68,
+      "spice_cocoa_nut": 52,
+      "dairy_sweet": 47
+    }
+  },
+  "validation_4_gold_audit": {
+    "sample_size": 20,
+    "dorm_accuracy": 1.0,
+    "dorm_precision": 1.0,
+    "dorm_recall": 1.0,
+    "dorm_f1": 1.0,
+    "sweetness_spearman_rho": 0.6138,
+    "sweetness_mae": 0.545,
+    "difficulty_spearman_rho": 0.8868,
+    "difficulty_mae": 0.38,
+    "rows": [
+      {
+        "id": "52853",
+        "name_zh": "英式牛油果生巧慕斯",
+        "name_en": "Chocolate Avocado Mousse",
+        "pred_dorm": true,
+        "ref_dorm": true,
+        "pred_sweetness": 2.3,
+        "ref_sweetness": 2.4,
+        "pred_difficulty": 2.2,
+        "ref_difficulty": 1.6
+      },
+      {
+        "id": "52791",
+        "name_zh": "英式伊顿草莓蛋白霜杯",
+        "name_en": "Eton Mess",
+        "pred_dorm": true,
+        "ref_dorm": true,
+        "pred_sweetness": 3.0,
+        "ref_sweetness": 3.5,
+        "pred_difficulty": 2.4,
+        "ref_difficulty": 1.8
+      },
+      {
+        "id": "52787",
+        "name_zh": "美式丝滑热巧克力软糖",
+        "name_en": "Hot Chocolate Fudge",
+        "pred_dorm": true,
+        "ref_dorm": true,
+        "pred_sweetness": 5.0,
+        "ref_sweetness": 4.2,
+        "pred_difficulty": 2.2,
+        "ref_difficulty": 1.6
+      },
+      {
+        "id": "53569",
+        "name_zh": "多米尼克香浓芒果奶昔",
+        "name_en": "Creamy mango smoothie",
+        "pred_dorm": true,
+        "ref_dorm": true,
+        "pred_sweetness": 3.3,
+        "ref_sweetness": 2.5,
+        "pred_difficulty": 1.7,
+        "ref_difficulty": 1.5
+      },
+      {
+        "id": "53163",
+        "name_zh": "西班牙无花果杏仁能量球",
+        "name_en": "Spanish fig & almond balls",
+        "pred_dorm": true,
+        "ref_dorm": true,
+        "pred_sweetness": 3.7,
+        "ref_sweetness": 3.2,
+        "pred_difficulty": 2.2,
+        "ref_difficulty": 1.9
+      },
+      {
+        "id": "53360",
+        "name_zh": "牙买加酸角糖球",
+        "name_en": "Caribbean Tamarind balls",
+        "pred_dorm": true,
+        "ref_dorm": true,
+        "pred_sweetness": 2.5,
+        "ref_sweetness": 3.4,
+        "pred_difficulty": 1.4,
+        "ref_difficulty": 1.4
+      },
+      {
+        "id": "53475",
+        "name_zh": "巴西炼乳巧克力松露球",
+        "name_en": "Brazilian chocolate truffles - brigadeiro",
+        "pred_dorm": true,
+        "ref_dorm": true,
+        "pred_sweetness": 3.4,
+        "ref_sweetness": 4.3,
+        "pred_difficulty": 2.1,
+        "ref_difficulty": 2.0
+      },
+      {
+        "id": "53522",
+        "name_zh": "哥伦比亚肉桂米布丁",
+        "name_en": "Arroz con Leche Recipe",
+        "pred_dorm": true,
+        "ref_dorm": true,
+        "pred_sweetness": 3.7,
+        "ref_sweetness": 3.6,
+        "pred_difficulty": 2.5,
+        "ref_difficulty": 2.3
+      },
+      {
+        "id": "53425",
+        "name_zh": "老挝香蕉西米椰奶露",
+        "name_en": "Authentic Laos Tapioca Pudding with Bananas",
+        "pred_dorm": true,
+        "ref_dorm": true,
+        "pred_sweetness": 2.5,
+        "ref_sweetness": 3.0,
+        "pred_difficulty": 2.3,
+        "ref_difficulty": 2.3
+      },
+      {
+        "id": "52924",
+        "name_zh": "加拿大免烤纳奈莫三重奏方糕",
+        "name_en": "Nanaimo Bars",
+        "pred_dorm": true,
+        "ref_dorm": true,
+        "pred_sweetness": 4.8,
+        "ref_sweetness": 4.4,
+        "pred_difficulty": 3.4,
+        "ref_difficulty": 3.0
+      },
+      {
+        "id": "53054",
+        "name_zh": "马来班兰椰浆双层糯米糕",
+        "name_en": "Seri muka kuih",
+        "pred_dorm": true,
+        "ref_dorm": true,
+        "pred_sweetness": 2.5,
+        "ref_sweetness": 3.1,
+        "pred_difficulty": 3.4,
+        "ref_difficulty": 3.1
+      },
+      {
+        "id": "53082",
+        "name_zh": "俄式橙香微醺鲜奶油草莓",
+        "name_en": "Strawberries Romanoff",
+        "pred_dorm": true,
+        "ref_dorm": true,
+        "pred_sweetness": 2.9,
+        "ref_sweetness": 2.8,
+        "pred_difficulty": 2.3,
+        "ref_difficulty": 1.7
+      },
+      {
+        "id": "52988",
+        "name_zh": "英式经典圣诞蒸布丁",
+        "name_en": "Classic Christmas pudding",
+        "pred_dorm": false,
+        "ref_dorm": false,
+        "pred_sweetness": 5.0,
+        "ref_sweetness": 4.2,
+        "pred_difficulty": 3.7,
+        "ref_difficulty": 4.1
+      },
+      {
+        "id": "52905",
+        "name_zh": "法式黑巧舒芙蕾",
+        "name_en": "Chocolate Souffle",
+        "pred_dorm": false,
+        "ref_dorm": false,
+        "pred_sweetness": 3.6,
+        "ref_sweetness": 3.0,
+        "pred_difficulty": 3.5,
+        "ref_difficulty": 4.2
+      },
+      {
+        "id": "52858",
+        "name_zh": "美式纽约重芝士蛋糕",
+        "name_en": "New York cheesecake",
+        "pred_dorm": false,
+        "ref_dorm": false,
+        "pred_sweetness": 3.0,
+        "ref_sweetness": 3.7,
+        "pred_difficulty": 3.3,
+        "ref_difficulty": 3.8
+      },
+      {
+        "id": "53153",
+        "name_zh": "西班牙肉桂吉事果",
+        "name_en": "Churros",
+        "pred_dorm": false,
+        "ref_dorm": false,
+        "pred_sweetness": 3.3,
+        "ref_sweetness": 3.4,
+        "pred_difficulty": 3.6,
+        "ref_difficulty": 3.5
+      },
+      {
+        "id": "53298",
+        "name_zh": "波兰玫瑰果酱甜甜圈",
+        "name_en": "Polish doughnuts (Pączki)",
+        "pred_dorm": false,
+        "ref_dorm": false,
+        "pred_sweetness": 4.4,
+        "ref_sweetness": 3.5,
+        "pred_difficulty": 5.0,
+        "ref_difficulty": 4.4
+      },
+      {
+        "id": "53046",
+        "name_zh": "葡萄牙酥皮蛋挞",
+        "name_en": "Portuguese custard tarts",
+        "pred_dorm": false,
+        "ref_dorm": false,
+        "pred_sweetness": 4.2,
+        "ref_sweetness": 3.4,
+        "pred_difficulty": 3.7,
+        "ref_difficulty": 3.9
+      },
+      {
+        "id": "53216",
+        "name_zh": "沙特玫瑰蜜糖芝士库纳法",
+        "name_en": "Knafeh",
+        "pred_dorm": false,
+        "ref_dorm": false,
+        "pred_sweetness": 3.3,
+        "ref_sweetness": 4.0,
+        "pred_difficulty": 3.1,
+        "ref_difficulty": 3.6
+      },
+      {
+        "id": "53474",
+        "name_zh": "博茨瓦纳甜炸面球",
+        "name_en": "Magwinya: Doughnut Bites from Botswana",
+        "pred_dorm": false,
+        "ref_dorm": false,
+        "pred_sweetness": 3.2,
+        "ref_sweetness": 3.1,
+        "pred_difficulty": 4.1,
+        "ref_difficulty": 3.4
+      }
+    ]
+  },
+  "ai_failure_cases": [
+    {
+      "id": "case_1_hub_bias",
+      "title": "AI Failure #1：风味网络“高频基础原料假象”（能跑但得出伪结论）",
+      "symptom": "初版由 AI 按“原始共现次数 (Raw Count)”排序绘制风味关联网络，Top-5 最粗连线全部被「醇厚奶香」「香草清甜」垄断（奶香出现率 86.2%），让人误以为“肉桂只搭奶香”，真正具有地域饮食特征的强搭配（如柑橘果酸×丝滑芝士、丝滑芝士×烘焙坚果、果园干果×咖啡微醺等）全部被淹没。",
+      "detection": "人工核查 Top-5 原始共现边与独立期望共现值后，发现 Raw Top-5 的 Lift 提升度仅在 0.987–1.046 之间，基本等于随机背景共现而非风味互补。",
+      "fix": "在分析引擎中计算每对风味的期望共现、Lift（提升度）、PMI 与 Fisher 单尾精确检验 p 值，默认以 Lift 编码连线强弱，并在界面 2 网络图顶部保留「关联强度 (Lift) / 原始共现 (Raw)」一键切换开关用于对照。",
+      "before_metric": "Raw Top-5 中含奶香/香草的通用边占比 5/5 (100%)",
+      "after_metric": "Lift Top-8 中含奶香/香草的边降至 0/8 (0.0%)，特征风味显著浮现"
+    },
+    {
+      "id": "case_2_silent_etl_bugs",
+      "title": "AI Failure #2：上游标签缺失与语境误判（静默丢数 + 咸菜混入甜品）",
+      "symptom": "AI 首次生成的清洗脚本直接丢弃了 44 条 strArea=None 的配方（直接丢失南美与东南亚大半版图）；同时把 TheMealDB 错标为甜品的“蒜香番茄酱面包果”(53454) 混入系统，并因正文包含 'chilled butter'（冷藏黄油）把无需冰箱定型的常温点心误判为“需冰箱冷藏”。",
+      "detection": "对清洗前后条数做差审计、抽查食材词频出现 garlic/tinned tomatos、以及对比 20 道人工标定食谱的冰箱需求标签时发现异常。",
+      "fix": "逐条核验 44 条缺失产地食谱的 strSource 原始域名补全国家并给 110m 地图缺失的 3 个加勒比岛屿配准真实经纬度；剔除含蒜/番茄且零甜味剂的 53454 异常条目；剔除 'chilled butter' 干扰后再判定冰箱需求。",
+      "before_metric": "产地完整率仅 73.8% (124/168)，含 1 条非甜品脏数据与 7 条岛国悬空",
+      "after_metric": "167 道有效甜品 100% 国家与经纬度落位（含 44 条溯源修复 + 7 条岛国配准），风味覆盖率 98.8%"
+    },
+    {
+      "id": "case_3_layout_distortion",
+      "title": "AI Failure #3：甜品星球“随机力导向拓扑伪影”与离散点重叠",
+      "symptom": "初版甜品星球直接用随机初值跑 d3.forceSimulation，每次刷新星团相对位置剧烈漂移，且二维间距与真实风味相似度几乎无关；同时界面 3 的 1–5 分散点因取值离散导致大量点重叠在一起。",
+      "detection": "运行 20 组随机种子稳定性测试并计算二维欧氏距离与真实风味 Jaccard 距离的 Spearman 相关系数，发现随机力导向保真度极低且跨种子漂移严重。",
+      "fix": "改用后端 Metric MDS（基于两两风味 Jaccard 距离矩阵）叠加轻度确定性防重叠松弛生成星球坐标，并给连续化的甜度/难度散点加入确定性微小哈希抖动与 2D 框选联动。",
+      "before_metric": "20 次随机力导向平均距离保真度 ρ=0.567，跨种子平均漂移 0.497",
+      "after_metric": "MDS+松弛布局距离保真度提升至 ρ=0.646 (p<1e-10)，跨刷新漂移 = 0.000"
+    }
+  ]
+}
